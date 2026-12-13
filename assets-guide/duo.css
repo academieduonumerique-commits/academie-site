@@ -1,0 +1,63 @@
+/* Académie Duo Numérique — styles communs (guide gratuit, pré-inscription, confidentialité) */
+@font-face{font-family:Nunito;font-weight:600;font-display:swap;src:url(fonts/nunito-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:800;font-display:swap;src:url(fonts/nunito-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:900;font-display:swap;src:url(fonts/nunito-latin-900-normal.woff2) format("woff2")}
+:root{
+  --violet:#5B21B6;--violet-f:#3B0F7A;--violet-m:#6D28D9;--magenta:#C026D3;--rose:#F5D0FE;
+  --fond:#FAF5FF;--lav:#EDE9FE;--lav-b:#E9D5FF;--gink:#1E1B2E;--ink-2:#4A4560;
+  --rafi:#C2410C;--rafi-f:#FFF1E6;--coco:#15803D;--coco-f:#ECFDF3;
+  --scene:#E0F2FE;--scene-b:#BAE6FD;--bleu:#0C4A6E;--vert:#2F7D32;--jaune:#FEF9C3;--jaune-b:#FACC15
+}
+.guide-page main *{min-width:0}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+.guide-page{font:600 17px/1.55 Nunito,system-ui,sans-serif;background:var(--fond);overflow-x:clip}
+.guide-page main{color:var(--gink)}
+.guide-page main a:not([class]){color:var(--violet-m);text-decoration:underline}
+.guide-page main p{margin:0}
+img{max-width:100%}
+a{color:var(--violet-m)}
+:focus-visible{outline:3px solid var(--magenta);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:10px 16px;z-index:50;font-weight:900}
+.skip:focus{left:8px}
+/* Éléments communs */
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;color:var(--violet-f);font-weight:800;padding:6px 16px;border-radius:40px;font-size:16px}
+.gbtn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border-radius:40px;font:900 18px Nunito,sans-serif;text-decoration:none;border:0;cursor:pointer}
+.gbtn-mag{background:var(--magenta);color:#fff}.gbtn-mag:hover{background:#A21CAF}
+.gbtn-blanc{background:#fff;color:var(--violet-f)}
+.gbtn-ligne{background:transparent;color:var(--violet-f);border:3px solid var(--violet-m)}
+.sec-titre{font-size:clamp(28px,4vw,42px);line-height:1.1;font-weight:900;color:var(--violet-f);margin:0 0 8px}
+.sec-sous{color:var(--ink-2);margin:0 0 24px;max-width:62ch}
+section.band{padding:56px 0}
+.carte{background:#fff;border:3px solid var(--lav-b);border-radius:26px;padding:24px}
+/* Bulles des mascottes */
+.say{display:flex;align-items:flex-end;gap:10px}
+.say>img{width:auto;height:110px;flex-shrink:0}
+.say p{position:relative;margin:0 0 30px;background:#fff;border:3px solid;border-radius:20px;padding:12px 16px;font-weight:800;font-size:17px}
+.say p::before{content:"";position:absolute;left:-12px;bottom:14px;border:10px solid transparent;border-right-color:inherit;border-left:0}
+.say.rafi p{border-color:var(--rafi)}.say.coco p{border-color:var(--coco)}
+.say p b.qui{display:block;font-size:14px;letter-spacing:.5px}
+.say.rafi b.qui{color:var(--rafi)}.say.coco b.qui{color:var(--coco)}
+.flotte{animation:flotte 3.2s ease-in-out infinite}
+.flotte.lent{animation-duration:4s;animation-delay:.6s}
+@keyframes flotte{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.say>img{animation:flotte 3.4s ease-in-out infinite;transform-origin:bottom center}
+.say.coco>img{animation-delay:.8s}
+.bouge{animation:respire 2.6s ease-in-out infinite;transform-origin:bottom center}
+@keyframes respire{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-6px) scale(1.03)}}
+.saut{animation:saut .32s ease-out infinite!important}
+@keyframes saut{0%,100%{transform:translateY(0)}45%{transform:translateY(-22px) rotate(-3deg)}}
+.joie{animation:joie .6s ease-in-out 3!important}
+@keyframes joie{0%,100%{transform:translateY(0) scale(1)}40%{transform:translateY(-26px) scale(1.06)}}
+.parle{animation:parle .5s ease-in-out infinite!important}
+@keyframes parle{0%,100%{transform:rotate(0)}50%{transform:rotate(-3deg) translateY(-4px)}}
+@media (max-width:640px){
+  body{font-size:16px}
+  .say>img{height:84px}
+  section.band{padding:40px 0}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{.site-header,.site-footer,.mobile-menu,.no-print{display:none!important}}
