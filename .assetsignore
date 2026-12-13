@@ -1,0 +1,9 @@
+# Fichiers a ne jamais publier
+.assetsignore
+wrangler.jsonc
+README.md
+.git/
+node_modules/
+outils/
+portail/
+CLAUDE.md
