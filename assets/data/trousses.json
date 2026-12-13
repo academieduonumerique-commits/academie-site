@@ -1,0 +1,427 @@
+{
+  "_note": "Trousses pédagogiques : PROPOSITIONS À VALIDER (3 novembre 2026). Aucun prix, stock, délai, dépôt ni condition de retour tant que rien n'est confirmé. Les corrigés et documents réservés aux formateurs ne vont jamais dans ce fichier ni sur le site public. Après modification, régénérer les pages (voir CLAUDE.md).",
+  "appellation": "Ma trousse — Académie Duo Numérique",
+  "statuts": {
+    "en-preparation": "Trousse en préparation — contenu et modalités à confirmer",
+    "disponible": "Disponible",
+    "non-rattachee": "Non rattachée"
+  },
+  "trousseNumeriqueType": [
+    "Guide de démarrage",
+    "Activités progressives",
+    "Fichiers de départ",
+    "Fiches pratiques",
+    "Carnet de progression",
+    "Fiche de projet final"
+  ],
+  "equipement": {
+    "coding-kids": {
+      "obligatoire": [
+        "Un ordinateur avec une connexion Internet",
+        "Un casque ou des écouteurs avec micro, pour échanger pendant les séances en direct",
+        "Un navigateur web à jour (Chrome, Firefox, Edge ou Safari)"
+      ],
+      "optionnel": [
+        "Une souris, plus pratique qu'un pavé tactile pour programmer",
+        "Une webcam, intégrée à l'ordinateur ou externe"
+      ],
+      "logiciels": "Scratch, gratuit, utilisé en ligne",
+      "compatibilite": "Critères de compatibilité de l'ordinateur précisés à l'ouverture d'une session"
+    },
+    "robotique": {
+      "obligatoire": [
+        "Un ordinateur avec une connexion Internet",
+        "Un casque ou des écouteurs avec micro, pour échanger pendant les séances en direct",
+        "Le matériel de robotique : à valider avec le programme. N'achetez rien avant la confirmation de l'Académie"
+      ],
+      "optionnel": [
+        "Une webcam, intégrée à l'ordinateur ou externe"
+      ],
+      "logiciels": null,
+      "compatibilite": "Matériel de robotique et logiciel à valider avec le programme"
+    },
+    "tech-ados": {
+      "obligatoire": [
+        "Un ordinateur avec une connexion Internet",
+        "Un casque ou des écouteurs avec micro, pour échanger pendant les séances en direct",
+        "Un navigateur web à jour (Chrome, Firefox, Edge ou Safari)",
+        "Du papier et un crayon, pour dessiner ses écrans avant de les coder"
+      ],
+      "optionnel": [
+        "Une webcam, intégrée à l'ordinateur ou externe"
+      ],
+      "logiciels": null,
+      "compatibilite": "Logiciels et critères de compatibilité précisés à l'ouverture d'une session"
+    },
+    "code-en-duo": {
+      "obligatoire": [
+        "Un ordinateur avec une connexion Internet, partagé par le parent et l'enfant",
+        "Des écouteurs ou les haut-parleurs de l'ordinateur, et un micro, pour échanger pendant les séances en direct",
+        "Un navigateur web à jour (Chrome, Firefox, Edge ou Safari)"
+      ],
+      "optionnel": [
+        "Le matériel propre au projet choisi, précisé avec vous",
+        "Une webcam, intégrée à l'ordinateur ou externe"
+      ],
+      "logiciels": null,
+      "compatibilite": "Logiciels et critères de compatibilité précisés à l'ouverture d'une session"
+    },
+    "duo-site-web": {
+      "obligatoire": [
+        "Un ordinateur avec une connexion Internet, partagé par le parent et l'enfant",
+        "Des écouteurs ou les haut-parleurs de l'ordinateur, et un micro, pour échanger pendant les séances en direct",
+        "Un navigateur web à jour (Chrome, Firefox, Edge ou Safari)",
+        "Quelques photos personnelles ou libres de droits pour illustrer le site"
+      ],
+      "optionnel": [
+        "Une webcam, intégrée à l'ordinateur ou externe"
+      ],
+      "logiciels": null,
+      "compatibilite": "Logiciels et critères de compatibilité précisés à l'ouverture d'une session"
+    },
+    "duo-application": {
+      "obligatoire": [
+        "Un ordinateur avec une connexion Internet, partagé par le parent et l'enfant",
+        "Des écouteurs ou les haut-parleurs de l'ordinateur, et un micro, pour échanger pendant les séances en direct",
+        "Un navigateur web à jour (Chrome, Firefox, Edge ou Safari)",
+        "Du papier et un crayon, pour dessiner les écrans de l'application"
+      ],
+      "optionnel": [
+        "Une webcam, intégrée à l'ordinateur ou externe"
+      ],
+      "logiciels": null,
+      "compatibilite": "Logiciels et critères de compatibilité précisés à l'ouverture d'une session"
+    },
+    "duo-securite": {
+      "obligatoire": [
+        "Un ordinateur avec une connexion Internet, partagé par le parent et l'enfant",
+        "Des écouteurs ou les haut-parleurs de l'ordinateur, et un micro, pour échanger pendant les séances en direct",
+        "Les appareils de la maison à vérifier ensemble (téléphone, tablette), si vous le souhaitez"
+      ],
+      "optionnel": [
+        "Une webcam, intégrée à l'ordinateur ou externe"
+      ],
+      "logiciels": null,
+      "compatibilite": "Logiciels et critères de compatibilité précisés à l'ouverture d'une session"
+    },
+    "duo-arnaques": {
+      "obligatoire": [
+        "Un ordinateur avec une connexion Internet, partagé par le parent et l'enfant",
+        "Des écouteurs ou les haut-parleurs de l'ordinateur, et un micro, pour échanger pendant les séances en direct",
+        "Du papier et des crayons de couleur, pour l'affiche des signaux d'alerte"
+      ],
+      "optionnel": [
+        "Une webcam, intégrée à l'ordinateur ou externe"
+      ],
+      "logiciels": null,
+      "compatibilite": "Logiciels et critères de compatibilité précisés à l'ouverture d'une session"
+    },
+    "duo-photo": {
+      "obligatoire": [
+        "Un ordinateur avec une connexion Internet, partagé par le parent et l'enfant",
+        "Des écouteurs ou les haut-parleurs de l'ordinateur, et un micro, pour échanger pendant les séances en direct",
+        "Des photos de famille ou de vos sorties, sur l'ordinateur ou un téléphone"
+      ],
+      "optionnel": [
+        "Une webcam, intégrée à l'ordinateur ou externe"
+      ],
+      "logiciels": null,
+      "compatibilite": "Logiciels et critères de compatibilité précisés à l'ouverture d'une session"
+    },
+    "duo-video": {
+      "obligatoire": [
+        "Un ordinateur avec une connexion Internet, partagé par le parent et l'enfant",
+        "Des écouteurs ou les haut-parleurs de l'ordinateur, et un micro, pour échanger pendant les séances en direct",
+        "Quelques vidéos ou photos tournées avec un téléphone ou une tablette"
+      ],
+      "optionnel": [
+        "Une webcam, intégrée à l'ordinateur ou externe"
+      ],
+      "logiciels": null,
+      "compatibilite": "Logiciels et critères de compatibilité précisés à l'ouverture d'une session"
+    },
+    "duo-pro-bureautique": {
+      "obligatoire": [
+        "Un ordinateur avec une connexion Internet",
+        "Un casque ou des écouteurs avec micro, pour échanger pendant les séances en direct"
+      ],
+      "optionnel": [
+        "Une webcam, intégrée à l'ordinateur ou externe"
+      ],
+      "logiciels": null,
+      "compatibilite": "Logiciels de bureautique et critères de compatibilité précisés à l'ouverture d'une session"
+    },
+    "duo-pro-ia": {
+      "obligatoire": [
+        "Un ordinateur avec une connexion Internet",
+        "Un casque ou des écouteurs avec micro, pour échanger pendant les séances en direct",
+        "Un navigateur web à jour (Chrome, Firefox, Edge ou Safari)"
+      ],
+      "optionnel": [
+        "Une webcam, intégrée à l'ordinateur ou externe"
+      ],
+      "logiciels": null,
+      "compatibilite": "Outils d'IA et critères de compatibilité précisés à l'ouverture d'une session"
+    },
+    "duo-pro-securite": {
+      "obligatoire": [
+        "Un ordinateur avec une connexion Internet",
+        "Un casque ou des écouteurs avec micro, pour échanger pendant les séances en direct"
+      ],
+      "optionnel": [
+        "Votre téléphone, pour activer la validation en deux étapes sur un compte",
+        "Une webcam, intégrée à l'ordinateur ou externe"
+      ],
+      "logiciels": null,
+      "compatibilite": "Logiciels et critères de compatibilité précisés à l'ouverture d'une session"
+    },
+    "duo-pro-web": {
+      "obligatoire": [
+        "Un ordinateur avec une connexion Internet",
+        "Un casque ou des écouteurs avec micro, pour échanger pendant les séances en direct",
+        "Un navigateur web à jour (Chrome, Firefox, Edge ou Safari)"
+      ],
+      "optionnel": [
+        "Une webcam, intégrée à l'ordinateur ou externe"
+      ],
+      "logiciels": null,
+      "compatibilite": "Logiciels et critères de compatibilité précisés à l'ouverture d'une session"
+    }
+  },
+  "trousses": [
+    {
+      "id": "trousse-coding-kids",
+      "image": "/assets/images/trousses/coding-kids.webp",
+      "imageNote": "Illustration de concept : elle ne montre pas forcément ce qui sera fourni. L'ordinateur n'est pas inclus.",
+      "formation": "coding-kids",
+      "formationNom": "Coding Kids",
+      "page": "/formations/coding-kids.html",
+      "parcours": "Coding Kids",
+      "public": "8 à 12 ans",
+      "niveau": "Débutant",
+      "utilite": "Garder une trace de ses idées et continuer à créer entre les séances.",
+      "physique": [
+        "Cartes de défis et de logique",
+        "Cahier de création",
+        "Crayons",
+        "Autocollants de progression",
+        "Pochette de rangement"
+      ],
+      "obligatoire": false,
+      "compatibilite": null,
+      "statutValidation": "proposition",
+      "disponibilite": "en-preparation",
+      "prix": null,
+      "miseAJour": "2026-11-03",
+      "afficher": true
+    },
+    {
+      "id": "trousse-robotique",
+      "image": "/assets/images/trousses/robotique.webp",
+      "imageNote": "Illustration de concept : le matériel de robotique reste à valider avec le programme. L'ordinateur n'est pas inclus.",
+      "formation": "robotique",
+      "formationNom": "Robotique",
+      "page": "/formations/robotique.html",
+      "parcours": "Robotique",
+      "public": "8 à 17 ans",
+      "niveau": "Débutant",
+      "utilite": "Réaliser les défis de robotique à la maison, avec le matériel qui sera validé pour le programme.",
+      "physique": [
+        "Robot programmable",
+        "Capteurs adaptés",
+        "Câble",
+        "Alimentation compatible",
+        "Tapis de parcours",
+        "Boîte de rangement"
+      ],
+      "obligatoire": false,
+      "compatibilite": "Matériel de robotique et logiciel à valider avec le programme",
+      "statutValidation": "proposition",
+      "disponibilite": "en-preparation",
+      "prix": null,
+      "miseAJour": "2026-11-03",
+      "afficher": true
+    },
+    {
+      "id": "trousse-tech-ados-web",
+      "formation": "tech-ados",
+      "formationNom": "Tech Ados",
+      "page": "/formations/python-avance-ados.html",
+      "parcours": "Tech Ados — Web et applications",
+      "public": "12 à 17 ans",
+      "niveau": "Avec une première expérience",
+      "utilite": "Concevoir un site ou une application sur papier avant de le coder, puis le tester.",
+      "physique": [
+        "Carnet de conception",
+        "Gabarits papier d'écrans",
+        "Cartes de fonctionnalités",
+        "Fiches de tests"
+      ],
+      "obligatoire": false,
+      "compatibilite": null,
+      "statutValidation": "proposition",
+      "disponibilite": "en-preparation",
+      "prix": null,
+      "miseAJour": "2026-11-06",
+      "afficher": true,
+      "image": "/assets/images/trousses/tech-ados-web.jpg",
+      "imageNote": "Image illustrative : des croquis d'écrans sur papier. Le téléphone et l'ordinateur ne sont pas inclus."
+    },
+    {
+      "id": "trousse-tech-ados-electronique",
+      "image": "/assets/images/trousses/tech-ados-electronique.webp",
+      "imageNote": "Illustration de concept : elle ne montre pas forcément ce qui sera fourni. L'ordinateur n'est pas inclus.",
+      "formation": null,
+      "formationNom": "Tech Ados",
+      "page": null,
+      "parcours": "Tech Ados — Python avec électronique",
+      "public": "12 à 17 ans",
+      "niveau": "À définir",
+      "utilite": "Relier un programme Python à des composants électroniques.",
+      "physique": [
+        "Carte programmable",
+        "Câble USB de données",
+        "Plaque d'essai",
+        "DEL",
+        "Résistances",
+        "Boutons",
+        "Fils",
+        "Capteurs"
+      ],
+      "obligatoire": false,
+      "compatibilite": "À confirmer",
+      "statutValidation": "proposition",
+      "disponibilite": "non-rattachee",
+      "prix": null,
+      "miseAJour": "2026-11-03",
+      "afficher": false,
+      "_raison": "Aucun parcours comprenant réellement de l'électronique n'est validé : la trousse n'est pas affichée."
+    },
+    {
+      "id": "trousse-code-en-duo",
+      "image": "/assets/images/trousses/code-en-duo.webp",
+      "imageNote": "Illustration de concept : elle ne montre pas forcément ce qui sera fourni. L'ordinateur n'est pas inclus.",
+      "formation": "code-en-duo",
+      "formationNom": "Code en Duo",
+      "page": "/formations/duo-numerique.html",
+      "parcours": "Code en Duo",
+      "public": "Un parent et son enfant, dès 8 ans",
+      "niveau": "Débutant",
+      "utilite": "Organiser le travail à deux et avancer ensemble sur le projet choisi.",
+      "physique": [
+        "Carnet partagé",
+        "Cartes de rôles parent-enfant",
+        "Défis à réaliser en duo",
+        "Matériel adapté au projet choisi"
+      ],
+      "obligatoire": false,
+      "compatibilite": null,
+      "statutValidation": "proposition",
+      "disponibilite": "en-preparation",
+      "prix": null,
+      "miseAJour": "2026-11-03",
+      "afficher": true
+    },
+    {
+      "id": "trousse-duo-pro-bureautique",
+      "formation": "duo-pro-bureautique",
+      "formationNom": "Duo Pro+",
+      "page": "/formations/duo-pro-bureautique.html",
+      "parcours": "Duo Pro+ — Informatique et bureautique",
+      "public": "Adultes, 18 ans et plus",
+      "niveau": "Débutant",
+      "utilite": "Retrouver les gestes essentiels et s'exercer à son rythme.",
+      "physique": [
+        "Guide illustré",
+        "Aide-mémoire clavier",
+        "Cahier d'exercices",
+        "Clé USB pour les activités"
+      ],
+      "obligatoire": false,
+      "compatibilite": null,
+      "statutValidation": "proposition",
+      "disponibilite": "en-preparation",
+      "prix": null,
+      "miseAJour": "2026-11-06",
+      "afficher": true,
+      "image": "/assets/images/trousses/duo-pro-bureautique.jpg",
+      "imageNote": "Image illustrative : un tableur à l'écran. L'ordinateur n'est pas inclus."
+    },
+    {
+      "id": "trousse-duo-pro-ia",
+      "formation": "duo-pro-ia",
+      "formationNom": "Duo Pro+",
+      "page": "/formations/duo-pro-ia.html",
+      "parcours": "Duo Pro+ — IA pratique",
+      "public": "Adultes, 18 ans et plus",
+      "niveau": "Débutant et intermédiaire",
+      "utilite": "Formuler de bonnes demandes à une IA et vérifier ses réponses.",
+      "physique": [
+        "Cahier de projets",
+        "Cartes pour structurer les demandes",
+        "Grille de vérification des réponses"
+      ],
+      "obligatoire": false,
+      "compatibilite": null,
+      "statutValidation": "proposition",
+      "disponibilite": "en-preparation",
+      "prix": null,
+      "miseAJour": "2026-11-06",
+      "afficher": true,
+      "image": "/assets/images/trousses/duo-pro-ia.jpg",
+      "imageNote": "Image illustrative : une adulte en cours en ligne. L'ordinateur n'est pas inclus."
+    },
+    {
+      "id": "trousse-duo-pro-securite",
+      "formation": "duo-pro-securite",
+      "formationNom": "Duo Pro+",
+      "page": "/formations/duo-pro-securite.html",
+      "parcours": "Duo Pro+ — Sécurité numérique",
+      "public": "Adultes, 18 ans et plus",
+      "niveau": "Débutant et intermédiaire",
+      "utilite": "S'entraîner à reconnaître les fraudes et protéger ses comptes.",
+      "physique": [
+        "Cartes de mise en situation",
+        "Checklist de protection",
+        "Carnet de suivi, sans mots de passe"
+      ],
+      "optionnelPhysique": [
+        "Support de sauvegarde"
+      ],
+      "obligatoire": false,
+      "compatibilite": null,
+      "statutValidation": "proposition",
+      "disponibilite": "en-preparation",
+      "prix": null,
+      "miseAJour": "2026-11-06",
+      "afficher": true,
+      "image": "/assets/images/trousses/duo-pro-securite.jpg",
+      "imageNote": "Image illustrative. Ni l'ordinateur ni la clé de sécurité ne sont inclus."
+    },
+    {
+      "id": "trousse-duo-pro-web",
+      "formation": "duo-pro-web",
+      "formationNom": "Duo Pro+",
+      "page": "/formations/duo-pro-web.html",
+      "parcours": "Duo Pro+ — Web et programmation",
+      "public": "Adultes, 18 ans et plus",
+      "niveau": "Débutant",
+      "utilite": "Découvrir la logique du web et préparer un premier projet.",
+      "physique": [
+        "Carnet de conception",
+        "Fiches de logique",
+        "Gabarits d'interfaces",
+        "Cartes de dépannage"
+      ],
+      "obligatoire": false,
+      "compatibilite": null,
+      "statutValidation": "proposition",
+      "disponibilite": "en-preparation",
+      "prix": null,
+      "miseAJour": "2026-11-06",
+      "afficher": true,
+      "image": "/assets/images/trousses/duo-pro-web.jpg",
+      "imageNote": "Image illustrative : du code HTML à l'écran. L'ordinateur n'est pas inclus."
+    }
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "_note": "Référence de contenu du catalogue (voir CLAUDE.md). Les pages HTML ne lisent pas encore ce fichier : garder les deux en accord. N'y mettre que des informations confirmées.",
+  "univers": [
+    {
+      "id": "minigenie-tech",
+      "nom": "MiniGénie Tech",
+      "public": "Enfants et ados",
+      "age": "8 à 17 ans",
+      "formations": [
+        "coding-kids",
+        "robotique",
+        "tech-ados"
+      ],
+      "page": "/formations/minigenie-tech.html"
+    },
+    {
+      "id": "numerique-en-duo",
+      "nom": "Numérique en Duo",
+      "public": "Un parent et son enfant",
+      "age": "dès 8 ans",
+      "formations": [
+        "code-en-duo",
+        "duo-site-web",
+        "duo-application",
+        "duo-securite",
+        "duo-arnaques",
+        "duo-photo",
+        "duo-video"
+      ],
+      "accroche": "Apprendre ensemble, créer et adopter de bonnes habitudes numériques.",
+      "page": "/formations/numerique-en-duo.html"
+    },
+    {
+      "id": "duo-pro-plus",
+      "nom": "Duo Pro+",
+      "public": "Adultes",
+      "age": "18 ans et plus",
+      "formations": [
+        "duo-pro-bureautique",
+        "duo-pro-ia",
+        "duo-pro-securite",
+        "duo-pro-web"
+      ],
+      "page": "/formations/duo-pro-plus.html"
+    }
+  ],
+  "formations": [
+    {
+      "id": "coding-kids",
+      "nom": "Coding Kids",
+      "univers": "minigenie-tech",
+      "age": "8 à 12 ans",
+      "page": "/formations/coding-kids.html",
+      "realisations": "Jeux, quiz et histoires animées"
+    },
+    {
+      "id": "robotique",
+      "nom": "Robotique",
+      "univers": "minigenie-tech",
+      "age": "8 à 17 ans",
+      "page": "/formations/robotique.html",
+      "realisations": "Robots et défis adaptés à l'âge",
+      "materiel": "à valider avec le programme ; aucun achat recommandé avant validation ; aucune simulation prévue"
+    },
+    {
+      "id": "tech-ados",
+      "nom": "Tech Ados",
+      "univers": "minigenie-tech",
+      "age": "12 à 17 ans",
+      "page": "/formations/python-avance-ados.html",
+      "realisations": "Sites web, Python et applications simples"
+    },
+    {
+      "id": "code-en-duo",
+      "nom": "Code en Duo",
+      "univers": "numerique-en-duo",
+      "age": "dès 8 ans (âge de l'enfant)",
+      "page": "/formations/duo-numerique.html",
+      "realisations": "Programmer ensemble un jeu, un quiz ou une histoire interactive"
+    },
+    {
+      "id": "duo-site-web",
+      "nom": "Créer un site web en duo",
+      "univers": "numerique-en-duo",
+      "age": "dès 10 ans (âge de l'enfant)",
+      "page": "/formations/site-web-en-duo.html",
+      "realisations": "Concevoir un petit site sur une passion, un projet familial ou une activité"
+    },
+    {
+      "id": "duo-application",
+      "nom": "Créer une application utile en duo",
+      "univers": "numerique-en-duo",
+      "age": "dès 12 ans (âge de l'enfant)",
+      "page": "/formations/application-en-duo.html",
+      "realisations": "Créer une application simple pour organiser un budget, des activités, des cours ou des services"
+    },
+    {
+      "id": "duo-securite",
+      "nom": "Sécurité numérique en famille",
+      "univers": "numerique-en-duo",
+      "age": "dès 8 ans (âge de l'enfant)",
+      "page": "/formations/securite-numerique-en-famille.html",
+      "realisations": "Mots de passe, protection des comptes, confidentialité et contrôle parental"
+    },
+    {
+      "id": "duo-arnaques",
+      "nom": "Reconnaître les arnaques en ligne",
+      "univers": "numerique-en-duo",
+      "age": "dès 8 ans (âge de l'enfant)",
+      "page": "/formations/arnaques-en-ligne.html",
+      "realisations": "Repérer les messages suspects, les faux concours et les demandes d'informations personnelles, puis réagir"
+    },
+    {
+      "id": "duo-photo",
+      "nom": "Photo et création visuelle en duo",
+      "univers": "numerique-en-duo",
+      "age": "dès 8 ans (âge de l'enfant)",
+      "page": "/formations/photo-creation-visuelle-en-duo.html",
+      "realisations": "Retoucher des photos, créer une affiche ou un album en respectant le droit à l'image"
+    },
+    {
+      "id": "duo-video",
+      "nom": "Montage vidéo en duo",
+      "univers": "numerique-en-duo",
+      "age": "dès 10 ans (âge de l'enfant)",
+      "page": "/formations/montage-video-en-duo.html",
+      "realisations": "Une courte vidéo avec images, titres, narration et musique autorisée"
+    },
+    {
+      "id": "duo-pro-bureautique",
+      "nom": "Informatique et bureautique",
+      "univers": "duo-pro-plus",
+      "age": "18 ans et plus",
+      "page": "/formations/duo-pro-bureautique.html",
+      "themes": [
+        "Informatique et bureautique",
+        "IA pratique",
+        "Sécurité numérique",
+        "Web et programmation"
+      ],
+      "realisations": "Documents, tableaux et budgets"
+    },
+    {
+      "id": "duo-pro-ia",
+      "nom": "IA pratique",
+      "univers": "duo-pro-plus",
+      "age": "18 ans et plus",
+      "page": "/formations/duo-pro-ia.html",
+      "themes": [
+        "Informatique et bureautique",
+        "IA pratique",
+        "Sécurité numérique",
+        "Web et programmation"
+      ],
+      "realisations": "Rédiger, créer, organiser et vérifier"
+    },
+    {
+      "id": "duo-pro-securite",
+      "nom": "Sécurité numérique",
+      "univers": "duo-pro-plus",
+      "age": "18 ans et plus",
+      "page": "/formations/duo-pro-securite.html",
+      "themes": [
+        "Informatique et bureautique",
+        "IA pratique",
+        "Sécurité numérique",
+        "Web et programmation"
+      ],
+      "realisations": "Protéger ses comptes et ses données"
+    },
+    {
+      "id": "duo-pro-web",
+      "nom": "Web et programmation",
+      "univers": "duo-pro-plus",
+      "age": "18 ans et plus",
+      "page": "/formations/duo-pro-web.html",
+      "themes": [
+        "Informatique et bureautique",
+        "IA pratique",
+        "Sécurité numérique",
+        "Web et programmation"
+      ],
+      "realisations": "Découvrir un domaine, créer un projet"
+    }
+  ],
+  "sessions": [
+    {
+      "id": "groupe-pilote-coding-kids",
+      "formation": "coding-kids",
+      "intitule": "Coding Kids — Mon premier jeu",
+      "nom": "Groupe pilote",
+      "statut": "inscriptions-ouvertes",
+      "format": "en ligne",
+      "periode": "16 janvier au 6 mars 2027",
+      "duree": "3 heures par séance, pause de 10 minutes chaque heure",
+      "prix": 300,
+      "dates": {
+        "debut": "2027-01-16",
+        "fin": "2027-03-06",
+        "jour": "samedi"
+      },
+      "horaire": "9 h 30 – 12 h 30, heure de Montréal",
+      "places": 6,
+      "formateur": null,
+      "inscription": "manifestation d'intérêt, sans engagement ni réservation",
+      "seances": 8,
+      "outil": "Google Meet",
+      "dateLimite": "2027-01-14",
+      "prixParPays": "Canada 300 $ CA (taxes incluses) ; Algérie 8 000 DA ; France, Belgique, Luxembourg 190 € ; Suisse 190 CHF ; États-Unis 220 $ US ; autres pays sur demande",
+      "paiement": "virement Interac au Canada, virement en dinars en Algérie, PayPal en Europe et aux États-Unis ; en une fois ou en deux versements de 150 $ (à l'inscription, puis avant le 6 février 2027) ; instructions par courriel",
+      "annulation": "aucuns frais d'inscription ; remboursement complet jusqu'à 24 heures avant la première séance (15 janvier 2027, 9 h 30) ; première séance à l'essai : remboursement complet si l'enfant n'aime pas, sur demande avant la 2e séance (23 janvier 2027) ; aucun ensuite",
+      "devise": "CAD",
+      "taxes": "incluses"
+    }
+  ],
+  "statuts": {
+    "ouvert": "Inscriptions ouvertes : session réelle et parcours d'inscription fonctionnel",
+    "a-venir": "Prochaine session à venir : demande d'information ou liste d'intérêt",
+    "formateur-recherche": "Formateur recherché : recrutement, ne vaut pas ouverture"
+  },
+  "formateurs": []
+}
