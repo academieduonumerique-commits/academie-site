@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280" fill="none" stroke="#5b2a8c" stroke-opacity=".10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- motif décoratif au trait (4 novembre 2026) : balises, écran, curseur, étoile, ampoule, souris -->
+  <path d="M30 40 l-14 14 l14 14 M62 40 l14 14 l-14 14 M52 34 l-12 40"/>
+  <rect x="160" y="26" width="64" height="42" rx="6"/><path d="M180 82 h24 M192 68 v14"/>
+  <path d="M118 120 v30 l8 -8 l6 14 l6 -3 l-6 -13 h11 z"/>
+  <path d="M236 140 l5 11 l12 1 l-9 8 l3 12 l-11 -6 l-11 6 l3 -12 l-9 -8 l12 -1 z"/>
+  <path d="M48 196 a18 18 0 1 1 22 0 v10 h-22 z M52 214 h14"/>
+  <rect x="170" y="200" width="30" height="46" rx="15"/><path d="M185 200 v12"/>
+  <circle cx="122" cy="238" r="3"/><circle cx="252" cy="246" r="3"/><circle cx="104" cy="40" r="3"/>
+  <path d="M10 130 h10 M15 125 v10 M262 80 h10 M267 75 v10"/>
+</svg>

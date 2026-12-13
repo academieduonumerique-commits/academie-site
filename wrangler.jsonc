@@ -1,0 +1,14 @@
+// Mise en ligne du site sur Cloudflare (Worker « academie-site », relié au dépôt GitHub, domaine academieduonumerique.com).
+// Site statique uniquement : pas de script, seulement des ressources servies depuis ce dossier.
+// Les fichiers exclus de la mise en ligne sont listés dans .assetsignore.
+// Publier : npx wrangler deploy   (seulement avec l'accord de la propriétaire)
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "academie-site",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": ".",
+    // une adresse inconnue affiche /404.html avec le code 404
+    "not_found_handling": "404-page"
+  }
+}
