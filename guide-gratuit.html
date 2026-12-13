@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide gratuit : 5 activités Scratch avec Rafi et Coco | Académie Duo Numérique</title>
+<meta name="claude:search" content="Aperçu privé du site de l’Académie Duo Numérique, version 22 : page du guide gratuit avec 5 missions Scratch interactives, deux mascottes renard et crocodile, barre de progression et diplôme, intégrée au menu et au style du site. Violet et rose.">
+<meta name="description" content="Transformez le temps d’écran de votre enfant en temps de création : 5 activités gratuites de programmation Scratch avec Rafi et Coco, pour les 8 à 12 ans et leurs parents. Sans inscription.">
+<link rel="canonical" href="https://academieduonumerique.com/guide-gratuit">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:site_name" content="Académie Duo Numérique">
+<meta property="og:title" content="5 activités gratuites de programmation avec Rafi et Coco">
+<meta property="og:description" content="Transformez le temps d’écran de votre enfant en temps de création ! Guide Scratch gratuit pour les 8 à 12 ans et leurs parents.">
+<meta property="og:url" content="https://academieduonumerique.com/guide-gratuit">
+<meta property="og:image" content="https://academieduonumerique.com/assets-guide/images/partage-guide.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#37195d">
+<link rel="preload" href="assets-guide/fonts/nunito-latin-900-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets-guide/duo.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LearningResource","name":"5 activités Scratch avec Rafi et Coco","description":"Guide gratuit et interactif pour découvrir la programmation avec Scratch, en famille.","url":"https://academieduonumerique.com/guide-gratuit","inLanguage":"fr-CA","isAccessibleForFree":true,"educationalLevel":"8 à 12 ans","learningResourceType":"Activités interactives","teaches":["boucles","conditions","séquences","événements"],"provider":{"@type":"EducationalOrganization","name":"Académie Duo Numérique","url":"https://academieduonumerique.com","email":"contact@academieduonumerique.com"}}
+</script>
+<style>
+/* Page du guide — VOICE ludique et rassurante · IDEA un carnet de missions · PICTURE Rafi et Coco sur scène · COLOUR violet de la marque, orange Rafi, vert Coco · LAYOUT missions en deux colonnes qui s'empilent sur téléphone */
+.progress{position:sticky;top:0;z-index:15;background:#fff;border-bottom:3px solid var(--lav)}
+.progress .wrap{display:flex;align-items:center;gap:14px;min-height:56px;flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.progress b{color:var(--violet-f);font-weight:900}
+.pistes{display:flex;gap:6px;flex:1 1 220px;max-width:420px}
+.piste{flex:1;height:14px;border-radius:10px;background:var(--lav);position:relative}
+.piste.ok{background:linear-gradient(90deg,var(--magenta),var(--violet-m))}
+.progress a{font-weight:800;font-size:15px}
+.g-hero{background:var(--violet);color:#fff;position:relative;overflow:hidden}
+.g-hero::before{content:"{ } </> ▶ ★ { } </> ▶ ★";position:absolute;inset:auto -40px 14px auto;font:900 64px Nunito,sans-serif;color:rgba(255,255,255,.07);white-space:nowrap;pointer-events:none}
+.g-hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:center;padding-top:44px;padding-bottom:44px}
+.g-hero-logo{width:120px;height:120px;background:#fff;border-radius:28px;padding:8px;margin-bottom:14px}
+.kick{margin:0 0 10px;font-weight:900;color:var(--rose);letter-spacing:.5px}
+.g-hero h1{margin:0 0 14px;font-size:clamp(34px,5.6vw,62px);line-height:1.04;font-weight:900;text-wrap:balance}
+.g-hero .msg{font-size:clamp(18px,2.2vw,22px);margin:0 0 18px;max-width:34ch}
+.g-hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.scene-hero{position:relative;display:flex;justify-content:center;align-items:flex-end;gap:6px;min-height:340px}
+.scene-hero img.m{height:250px;width:auto}
+.scene-hero .bul{position:absolute;background:#fff;color:var(--ink);border-radius:18px;padding:10px 14px;font-weight:900;font-size:17px;max-width:260px;border:3px solid;z-index:1}
+.scene-hero .b-r{top:0;left:2%;border-color:var(--rafi)}
+.scene-hero .b-c{top:34px;right:0;border-color:var(--coco)}
+/* Interface Scratch */
+.ui{display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,1.3fr) minmax(0,1.2fr);gap:0;border:3px solid #CBD5E1;border-radius:20px;overflow:hidden;background:#fff;min-height:300px}
+.ui>div{padding:46px 14px 14px;position:relative}
+.ui .pal{background:#F8FAFC;border-right:2px solid #E2E8F0;display:flex;flex-direction:column;gap:8px;font-size:13px;font-weight:800}
+.ui .pal span{display:flex;align-items:center;gap:6px}.ui .pal i{width:18px;height:18px;border-radius:50%;flex-shrink:0}
+.ui .blocs{background:#F8FAFC;border-right:2px solid #E2E8F0;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.ui .code{display:flex;flex-direction:column;align-items:flex-start;gap:4px;background-image:radial-gradient(#E2E8F0 1.2px,transparent 1.2px);background-size:16px 16px}
+.ui .scn{background:#F1F5F9;border-left:2px solid #E2E8F0}
+.ui .barre{display:flex;gap:8px;margin-bottom:8px}
+.ui .drap{width:34px;height:34px;border-radius:8px;background:#fff;border:2px solid #CBD5E1;display:flex;align-items:center;justify-content:center}
+.ui .stop{width:34px;height:34px;border-radius:8px;background:#fff;border:2px solid #CBD5E1;display:flex;align-items:center;justify-content:center}
+.ui .stop i{width:16px;height:16px;background:#E11D48;clip-path:polygon(30% 0,70% 0,100% 30%,100% 70%,70% 100%,30% 100%,0 70%,0 30%)}
+.ui .ecran{background:#fff;border:2px solid #CBD5E1;border-radius:10px;height:150px;display:flex;align-items:flex-end;justify-content:center}
+.ui .ecran img{height:110px;width:auto}
+.pastille{position:absolute;top:8px;left:10px;width:34px;height:34px;border-radius:50%;background:var(--magenta);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.legende{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+.legende div{display:flex;gap:10px;align-items:flex-start}
+.legende .pastille{position:static;flex-shrink:0}
+.intro-bas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
+.intro-bas .carte{display:flex;flex-direction:column;gap:8px}
+.intro-bas b{font-size:19px;color:var(--violet-f)}
+/* Blocs Scratch */
+.b{display:inline-block;font-weight:800;font-size:15px;line-height:1.25;padding:6px 11px;border-radius:7px;color:#fff;vertical-align:middle}
+.hat{border-radius:18px 18px 7px 7px;padding-top:10px}
+.ev{background:#FFBF00;color:#3D2A00}.ctl{background:#FFAB19;color:#3D2600}.mov{background:#3373CC}.look{background:#8A55D7}
+.snd{background:#B848B8}.sen{background:#236C93}.op{background:#287A28}.mus{background:#0B7A5C}
+.c{display:inline-flex;flex-direction:column;align-items:flex-start;border-radius:7px;padding-bottom:12px;font-weight:800;font-size:15px}
+.c>.t{padding:6px 11px}
+.c>.dedans{margin-left:20px;background:#fff;padding:5px 6px 5px 5px;display:flex;flex-direction:column;gap:4px;align-items:flex-start;align-self:stretch}
+.trou{border:2px solid rgba(255,255,255,.8);border-radius:16px;padding:0 8px;margin:0 3px}
+.pile{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.drapeau{display:inline-flex;vertical-align:middle}
+/* Missions */
+.mission{background:#fff;border:3px solid var(--lav-b);border-radius:30px;padding:clamp(18px,3vw,32px);margin:36px 0;scroll-margin-top:80px}
+.mission.fini{border-color:#86EFAC}
+.m-head{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:14px}
+.m-num{width:66px;height:66px;border-radius:22px;background:var(--magenta);color:#fff;font-size:34px;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0;transform:rotate(-4deg)}
+.m-kick{margin:0;font-weight:900;color:var(--magenta)}
+.m-head h2{margin:0;font-size:clamp(26px,3.6vw,40px);line-height:1.08;font-weight:900;color:var(--violet-f)}
+.m-etat{margin-left:auto;font-weight:900;color:var(--coco);background:var(--coco-f);border-radius:30px;padding:6px 14px}
+.m-etat[hidden]{display:none}
+.obj{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0 20px}
+.obj b{color:var(--violet-f)}
+.obj .chip{background:var(--lav)}
+.m-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.m-grid h3{display:flex;align-items:center;gap:10px;margin:0 0 10px;font-size:22px;font-weight:900;color:var(--violet-f)}
+.ab{width:36px;height:36px;border-radius:50%;background:var(--violet);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0}
+.guide{background:var(--jaune);border:3px solid var(--jaune-b);border-radius:16px;padding:10px 14px;font-weight:900;font-size:18px;margin-bottom:10px;min-height:52px;display:flex;align-items:center}
+.stage{position:relative;height:330px;background:var(--scene);border:3px solid var(--scene-b);border-radius:22px;overflow:hidden;touch-action:manipulation}
+.stage .m{position:absolute;height:150px;width:auto;pointer-events:none;user-select:none}
+.ctrl-haut{position:absolute;top:12px;left:12px;right:12px;display:flex;gap:8px;align-items:flex-start;z-index:2}
+.go{display:inline-flex;align-items:center;gap:8px;background:var(--vert);color:#fff;border:0;border-radius:40px;padding:8px 16px 8px 12px;min-height:48px;font:900 17px Nunito,sans-serif;cursor:pointer}
+.stopb{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;border:3px solid #E11D48;background:#fff;cursor:pointer}
+.stopb i{width:18px;height:18px;background:#E11D48;clip-path:polygon(30% 0,70% 0,100% 30%,100% 70%,70% 100%,30% 100%,0 70%,0 30%)}
+.bulle{position:absolute;background:#fff;border:3px solid var(--ink);border-radius:18px;padding:8px 14px;font-weight:900;font-size:18px;white-space:nowrap;z-index:1}
+.bulle[hidden]{display:none}
+.touches{position:absolute;bottom:12px;right:12px;display:flex;gap:10px;z-index:2}
+.touche{-webkit-touch-callout:none;min-width:64px;min-height:64px;border-radius:16px;border:3px solid var(--bleu);background:#fff;color:var(--bleu);font:900 26px Nunito,sans-serif;cursor:pointer;padding:0 14px;touch-action:none;user-select:none;-webkit-user-select:none}
+.touche[hidden]{display:none}
+.touche.appui{background:var(--bleu);color:#fff}
+.demander{position:absolute;left:12px;right:12px;bottom:12px;display:flex;gap:8px;background:#fff;border:3px solid var(--sen,#236C93);border-radius:16px;padding:8px;z-index:2}
+.demander[hidden]{display:none}
+.demander input{flex:1;font:800 18px Nunito,sans-serif;border:2px solid #CBD5E1;border-radius:10px;padding:8px 10px;min-height:46px}
+.demander button{min-width:56px;min-height:46px;border-radius:12px;border:0;background:#236C93;color:#fff;font:900 20px Nunito,sans-serif;cursor:pointer}
+.cadeau{position:absolute;top:50%;left:60%;transform:translate(-50%,-50%);background:none;border:0;cursor:pointer;padding:6px;border-radius:24px}
+.barres{position:absolute;left:150px;right:14px;bottom:20px;display:flex;justify-content:center;align-items:flex-end;gap:12px}
+.barre{flex:1;max-width:80px;display:flex;flex-direction:column;align-items:center;gap:6px;font-weight:900;color:var(--bleu)}
+.barre i{display:block;width:100%;border-radius:14px;background:#A7F3D0}
+.barre.on i{background:#0B7A5C}
+.pulse{animation:pulse 1.1s ease-in-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(234,179,8,.95)}70%{box-shadow:0 0 0 16px rgba(234,179,8,0)}100%{box-shadow:0 0 0 0 rgba(234,179,8,0)}}
+.prog-ex{margin-top:14px;background:#F8FAFC;border:2px dashed #CBD5E1;border-radius:16px;padding:12px}
+.prog-ex p{margin:0 0 8px;font-weight:900;font-size:15px;color:var(--ink-2)}
+ol.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;background:var(--fond);border-radius:16px;padding:10px 12px 10px 56px;font-weight:800}
+ol.steps li::before{content:counter(s);position:absolute;left:12px;top:10px;width:32px;height:32px;border-radius:50%;background:var(--violet);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center}
+ol.steps small{display:block;font-weight:600;color:var(--ink-2);font-size:15px;margin-top:4px}
+.cat{font-weight:900}
+.cat::before{content:"";display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:5px;vertical-align:-1px;background:currentColor}
+.c-ev{color:#B78600}.c-ctl{color:#C77700}.c-mov{color:#3373CC}.c-look{color:#8A55D7}.c-snd{color:#B848B8}.c-sen{color:#236C93}.c-op{color:#287A28}.c-mus{color:#0B7A5C}
+.boite{margin-top:14px;border-radius:18px;padding:12px 14px}
+details.indice{background:var(--coco-f);border:3px solid #BBF7D0}
+details.indice summary{cursor:pointer;font-weight:900;color:var(--coco);min-height:32px;display:flex;align-items:center;gap:8px}
+details.indice .say{margin-top:10px}
+.defi{background:var(--rafi-f);border:3px solid #FED7AA}
+.reussi{margin-top:16px;width:100%;min-height:58px;border-radius:18px;border:3px solid var(--coco);background:#fff;color:var(--coco);font:900 19px Nunito,sans-serif;cursor:pointer}
+.reussi[aria-pressed=true]{background:var(--coco);color:#fff}
+.bravo[hidden]{display:none}
+.bravo{margin-top:12px}
+/* Pourquoi, approche, offres */
+.grille4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.grille4 .carte svg{width:56px;height:56px}
+.grille4 b,.grille3 b{display:block;font-size:20px;color:var(--violet-f);margin:6px 0 4px}
+.grille3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.offres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.offre{background:#fff;border:3px solid var(--lav-b);border-radius:28px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.offre h3{margin:0;font-size:30px;font-weight:900;color:var(--violet-f)}
+.offre .chips .chip{background:var(--lav)}
+.offre .gbtn{align-self:flex-start;margin-top:auto}
+/* Diplôme */
+.diplome{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
+.diplome canvas{width:100%;height:auto;border-radius:16px;box-shadow:0 8px 30px rgba(59,15,122,.18);background:#fff}
+.diplome label{display:flex;flex-direction:column;gap:6px;font-weight:900;margin:12px 0}
+.diplome input{font:800 18px Nunito,sans-serif;padding:10px 12px;border:2px solid #C4B5FD;border-radius:12px;min-height:50px}
+.verrou{font-weight:900;color:#A21CAF}
+/* Parents */
+.parents{background:var(--violet);color:#fff;border-radius:30px;padding:clamp(22px,4vw,40px)}
+.parents .sec-titre{color:#fff}
+.parents .sec-sous{color:var(--rose)}
+.choix{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.choix a{background:#fff;color:var(--violet-f);border-radius:20px;padding:16px;text-decoration:none;font-weight:900;display:flex;flex-direction:column;gap:6px;min-height:110px}
+.choix a span{font-weight:600;color:var(--ink-2);font-size:15px}
+.choix a:hover{outline:3px solid var(--rose)}
+@media (max-width:900px){
+  .g-hero .wrap{grid-template-columns:minmax(0,1fr)}
+  .scene-hero{min-height:280px}.scene-hero img.m{height:200px}
+  .m-grid,.offres,.diplome{grid-template-columns:minmax(0,1fr)}
+  .grille4{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .grille3,.intro-bas{grid-template-columns:minmax(0,1fr)}
+  .ui{grid-template-columns:96px minmax(0,1fr) minmax(0,1fr)}
+  .ui .scn{grid-column:1/-1;border-left:0;border-top:2px solid #E2E8F0}
+  .legende{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:560px){
+  .grille4,.legende{grid-template-columns:minmax(0,1fr)}
+  .ui{grid-template-columns:minmax(0,1fr)}
+  .ui .pal{flex-direction:row;flex-wrap:wrap;border-right:0;border-bottom:2px solid #E2E8F0}
+  .ui .blocs{border-right:0}
+  .stage{height:310px}
+  .stage .m{height:120px}
+  .barres{left:120px}
+  .bulle{font-size:16px}
+  .m-etat{margin-left:0}
+  .scene-hero{min-height:250px}
+  .scene-hero .bul{font-size:14px;max-width:150px;padding:8px 10px}
+  .scene-hero .b-c{top:70px}
+}
+</style>
+</head>
+<body class="guide-page">
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="container nav-row">
+    <a href="index.html" class="brand">
+      <img class="brand-logo" src="assets/logo-header.png" alt="" width="64" height="60">
+      <span>Académie Duo Numérique<span>Formation numérique pour tous</span></span>
+    </a>
+    <nav class="main-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a class="nav-link" href="index.html">Accueil</a></li>
+        <li><a class="nav-link" href="guide-gratuit.html" aria-current="page">Guide gratuit</a></li>
+        <li class="has-dropdown">
+          <button class="nav-link" type="button">Formations <span aria-hidden="true">▾</span></button>
+          <ul class="dropdown">
+<li class="dd-group"><a href="formations/index.html#minigenie">Enfants et ados <small>MiniGénie Tech</small></a></li>
+<li class="dd-item"><a href="formations/coding-kids.html">Coding Kids <small>6 – 12 ans</small></a></li><li class="dd-item"><a href="formations/robotique.html">Robotique éducative <small>8 – 16 ans</small></a></li><li class="dd-item"><a href="formations/python-avance-ados.html">Tech Ados <small>13 – 17 ans</small></a></li><li class="dd-group"><a href="formations/index.html#duo">Parent et enfant</a></li>
+<li class="dd-item"><a href="formations/duo-numerique.html">Code en Duo</a></li><li class="dd-group"><a href="formations/index.html#pro">Adultes</a></li>
+<li class="dd-item"><a href="formations/duo-pro-plus.html">Duo Pro+</a></li>          </ul>
+        </li>
+        <li class="has-dropdown">
+          <button class="nav-link" type="button">Admissions <span aria-hidden="true">▾</span></button>
+          <ul class="dropdown">
+<li class="dd-item"><a href="admissions/comment-sinscrire.html">Comment s&#39;inscrire</a></li><li class="dd-item"><a href="admissions/tarifs.html">Tarifs</a></li><li class="dd-item"><a href="admissions/aide-financiere.html">Aide financière</a></li>          </ul>
+        </li>
+        <li><a class="nav-link" href="a-propos/index.html">À propos</a></li>
+        <li><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <a href="contact.html" class="btn btn-dark" style="padding:10px 20px;">Demander des informations</a>
+      <button class="hamburger" type="button" data-open-menu aria-label="Ouvrir le menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu">
+  <div class="mobile-menu-top">
+    <span class="brand"><img class="brand-logo" src="assets/logo-header.png" alt="" width="64" height="60"> Académie Duo Numérique</span>
+    <button class="close-menu" type="button" data-close-menu aria-label="Fermer le menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+  </div>
+  <ul>
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="guide-gratuit.html">Guide gratuit</a></li>
+    <li>
+      <details>
+        <summary>Formations</summary>
+        <ul>
+<li class="dd-group"><a href="formations/index.html#minigenie">Enfants et ados <small>MiniGénie Tech</small></a></li>
+<li class="dd-item"><a href="formations/coding-kids.html">Coding Kids <small>6 – 12 ans</small></a></li><li class="dd-item"><a href="formations/robotique.html">Robotique éducative <small>8 – 16 ans</small></a></li><li class="dd-item"><a href="formations/python-avance-ados.html">Tech Ados <small>13 – 17 ans</small></a></li><li class="dd-group"><a href="formations/index.html#duo">Parent et enfant</a></li>
+<li class="dd-item"><a href="formations/duo-numerique.html">Code en Duo</a></li><li class="dd-group"><a href="formations/index.html#pro">Adultes</a></li>
+<li class="dd-item"><a href="formations/duo-pro-plus.html">Duo Pro+</a></li>        </ul>
+      </details>
+    </li>
+    <li>
+      <details>
+        <summary>Admissions</summary>
+        <ul>
+<li class="dd-item"><a href="admissions/comment-sinscrire.html">Comment s&#39;inscrire</a></li><li class="dd-item"><a href="admissions/tarifs.html">Tarifs</a></li><li class="dd-item"><a href="admissions/aide-financiere.html">Aide financière</a></li>        </ul>
+      </details>
+    </li>
+    <li><a href="a-propos/index.html">À propos</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  <div class="mobile-menu-cta">
+    <a href="contact.html" class="btn btn-primary btn-block">Demander des informations</a>
+  </div>
+</div>
+
+<div class="progress" aria-label="Progression dans le guide">
+<div class="wrap">
+<b id="prog-texte">Missions réussies : 0 / 5</b>
+<div class="pistes" aria-hidden="true"><span class="piste"></span><span class="piste"></span><span class="piste"></span><span class="piste"></span><span class="piste"></span></div>
+<a href="#diplome">Mon diplôme</a>
+</div>
+</div>
+
+<main id="contenu">
+<section class="g-hero">
+<div class="wrap">
+<div>
+<img class="g-hero-logo" src="assets-guide/images/logo.webp" alt="Logo de l’Académie Duo Numérique" width="120" height="120">
+<p class="kick">GUIDE GRATUIT · ENFANTS DE 8 À 12 ANS ET LEURS PARENTS</p>
+<h1>L’aventure Scratch de Rafi et Coco</h1>
+<p class="msg">Transformez le temps d’écran de votre enfant en temps de création ! 5 missions de programmation à vivre en famille.</p>
+<div class="chips"><span class="chip">Gratuit</span><span class="chip">Sans inscription</span><span class="chip">10 à 20 min par mission</span><span class="chip">Rien à installer</span></div>
+<div class="actions">
+<a class="gbtn gbtn-blanc" href="#scratch">Commencer l’aventure ▶</a>
+<a class="gbtn gbtn-ligne" style="color:#fff;border-color:#fff" href="guide-gratuit-rafi-coco.pdf" download>Télécharger le guide PDF</a>
+</div>
+</div>
+<div class="scene-hero" aria-hidden="true">
+<span class="bul b-r">Prêt·e pour 5 missions ?</span>
+<img class="m flotte" src="assets-guide/images/rafi-saute.webp" alt="" width="367" height="400">
+<img class="m flotte lent" src="assets-guide/images/coco-saute.webp" alt="" width="378" height="400">
+<span class="bul b-c">Je t’aide à chaque étape !</span>
+</div>
+</div>
+</section>
+
+<section class="band" id="scratch">
+<div class="wrap">
+<h2 class="sec-titre">Avant de partir : voici Scratch</h2>
+<p class="sec-sous">Scratch est un outil gratuit pour apprendre à programmer avec des blocs de couleur qu’on assemble comme des pièces de casse-tête. Il fonctionne dans le navigateur, sur ordinateur ou sur tablette.</p>
+<div class="ui" role="img" aria-label="Schéma de l’écran de Scratch : à gauche les catégories, puis les blocs, au centre la zone de code, à droite la scène avec le drapeau vert">
+<div class="pal"><span class="pastille">1</span>
+<span><i style="background:#3373CC"></i>Mouvement</span><span><i style="background:#8A55D7"></i>Apparence</span><span><i style="background:#B848B8"></i>Son</span><span><i style="background:#FFBF00"></i>Événements</span><span><i style="background:#FFAB19"></i>Contrôle</span><span><i style="background:#236C93"></i>Capteurs</span><span><i style="background:#287A28"></i>Opérateurs</span>
+</div>
+<div class="blocs"><span class="pastille">2</span>
+<span class="b hat ev">quand <svg class="drapeau" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4h12l-2.5 4L17 12H5" fill="#3DAF4A" stroke="#1F6E2A" stroke-width="1.5"/></svg> est cliqué</span>
+<span class="b mov">avancer de 10 pas</span>
+<span class="b look">dire Bonjour !</span>
+</div>
+<div class="code"><span class="pastille">3</span>
+<span class="b hat ev">quand <svg class="drapeau" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4h12l-2.5 4L17 12H5" fill="#3DAF4A" stroke="#1F6E2A" stroke-width="1.5"/></svg> est cliqué</span>
+<span class="b look">dire Bonjour !</span>
+</div>
+<div class="scn"><span class="pastille">4</span>
+<div class="barre"><span class="drap"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4h12l-2.5 4L17 12H5" fill="#3DAF4A" stroke="#1F6E2A" stroke-width="1.5"/></svg></span><span class="stop"><i></i></span></div>
+<div class="ecran"><img src="assets-guide/images/rafi-content.webp" alt="" width="300" height="400" loading="lazy"></div>
+</div>
+</div>
+<div class="legende">
+<div><span class="pastille">1</span><span><b>Les catégories</b> : chaque couleur range une famille de blocs.</span></div>
+<div><span class="pastille">2</span><span><b>Les blocs</b> : chaque bloc donne un ordre à l’ordinateur.</span></div>
+<div><span class="pastille">3</span><span><b>La zone de code</b> : on y glisse les blocs. Ils s’aimantent l’un sous l’autre.</span></div>
+<div><span class="pastille">4</span><span><b>La scène</b> : le drapeau vert lance le programme, le panneau rouge l’arrête.</span></div>
+</div>
+<div class="intro-bas">
+<div class="carte"><b>1. Ouvrez Scratch</b><span>Allez sur <a href="https://scratch.mit.edu/projects/editor/?tutorial=getStarted" target="_blank" rel="noopener">scratch.mit.edu</a> et cliquez sur « Créer ». Pas besoin de compte pour essayer.</span></div>
+<div class="carte"><b>2. Regardez l’exemple</b><span>Dans chaque mission, cliquez sur le bouton qui clignote et suivez la bande jaune.</span></div>
+<div class="carte"><b>3. Refaites-le ensemble</b><span>L’enfant tient la souris, le parent lit les étapes. Puis cliquez sur « On l’a réussi ! ».</span></div>
+</div>
+<div class="say coco" style="margin-top:22px"><img src="assets-guide/images/coco-parle.webp" alt="Coco" width="352" height="400" loading="lazy"><p><b class="qui">COCO</b>Une erreur, ce n’est pas grave : c’est un indice ! On cherche ensemble quel bloc corriger.</p></div>
+</div>
+</section>
+
+<div class="wrap">
+
+<!-- ============ MISSION 1 ============ -->
+<article class="mission" id="mission-1" data-m="1">
+<div class="m-head"><span class="m-num">1</span><div><p class="m-kick">Mission 1 · 10 min</p><h2>Le jeu vidéo de Rafi</h2></div><span class="m-etat" hidden>✓ Réussie</span></div>
+<div class="say rafi"><img src="assets-guide/images/rafi-parle.webp" alt="Rafi" width="353" height="400" loading="lazy"><p><b class="qui">RAFI</b>Ta mission : me faire avancer avec la flèche droite du clavier, comme dans un vrai jeu vidéo !</p></div>
+<p class="obj"><b>Objectifs :</b><span class="chip">lancer un programme</span><span class="chip">répéter (une boucle)</span><span class="chip">tester une condition</span></p>
+<div class="m-grid">
+<div>
+<h3><span class="ab">A</span>Regarde l’exemple</h3>
+<div class="guide" aria-live="polite" data-g>① Clique sur le drapeau vert</div>
+<div class="stage" id="s1">
+<div class="ctrl-haut"><button class="go pulse" type="button" data-go>▶ Drapeau vert</button><button class="stopb" type="button" aria-label="Arrêter (panneau rouge)" data-stop><i></i></button></div>
+<img class="m bouge" data-p src="assets-guide/images/rafi-content.webp" alt="Rafi" width="300" height="400" style="bottom:90px;left:16px">
+<div class="touches"><button class="touche" type="button" aria-label="Flèche gauche" data-l hidden>←</button><button class="touche" type="button" aria-label="Flèche droite (garder appuyé)" data-r>→</button></div>
+</div>
+<div class="prog-ex"><p>Le programme de l’exemple</p>
+<div class="pile">
+<span class="b hat ev">quand <svg class="drapeau" width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4h12l-2.5 4L17 12H5" fill="#3DAF4A" stroke="#1F6E2A" stroke-width="1.5"/></svg> est cliqué</span>
+<span class="c ctl"><span class="t">répéter indéfiniment</span><span class="dedans">
+<span class="c ctl"><span class="t">si <span class="trou sen" style="background:#236C93;color:#fff">touche flèche droite pressée ?</span> alors</span><span class="dedans"><span class="b mov">avancer de 10 pas</span></span></span>
+<span class="c ctl" data-defi1 hidden><span class="t">si <span class="trou" style="background:#236C93;color:#fff">touche flèche gauche pressée ?</span> alors</span><span class="dedans"><span class="b mov">avancer de -10 pas</span></span></span>
+</span></span>
+</div></div>
+</div>
+<div>
+<h3><span class="ab">B</span>À toi, dans Scratch</h3>
+<ol class="steps">
+<li><span class="cat c-ev">Événements</span> → glisse <span class="b hat ev">quand <svg class="drapeau" width="16" height="16" viewBox="0 0 24 24" aria-label="drapeau vert" role="img"><path d="M5 21V4h12l-2.5 4L17 12H5" fill="#3DAF4A" stroke="#1F6E2A" stroke-width="1.5"/></svg> est cliqué</span><small>Le bouton de départ : le programme commence quand on clique sur le drapeau.</small></li>
+<li><span class="cat c-ctl">Contrôle</span> → colle dessous <span class="b ctl">répéter indéfiniment</span><small>Une boucle : ce qui est dedans recommence sans arrêt.</small></li>
+<li><span class="cat c-ctl">Contrôle</span> → mets dedans <span class="b ctl">si … alors</span><small>Une condition : l’action se fait seulement si c’est vrai.</small></li>
+<li><span class="cat c-sen">Capteurs</span> → glisse <span class="b sen">touche espace pressée ?</span> dans le trou du « si », puis choisis « flèche droite »<small>Ce bloc vérifie si la touche est enfoncée.</small></li>
+<li><span class="cat c-mov">Mouvement</span> → mets dans le « si » <span class="b mov">avancer de 10 pas</span><small>Le personnage se déplace vers la droite.</small></li>
+<li>Clique sur le drapeau vert, puis garde la flèche → enfoncée.</li>
+</ol>
+<details class="boite indice"><summary>💡 Besoin d’un indice ?</summary><div class="say coco"><img src="assets-guide/images/coco-parle.webp" alt="Coco" width="352" height="400" loading="lazy"><p><b class="qui">COCO</b>Le « si » a un trou en forme de losange : c’est là que se place le bloc bleu clair. Dans son petit menu, choisis « flèche droite ».</p></div></details>
+<div class="boite defi"><div class="say rafi"><img src="assets-guide/images/rafi-saute.webp" alt="Rafi" width="367" height="400" loading="lazy"><p><b class="qui">DÉFI DE RAFI</b>Fais-moi reculer avec la flèche ← ! Ajoute un 2<sup>e</sup> « si » avec <span class="b mov">avancer de -10 pas</span>.</p></div>
+<label style="display:flex;gap:10px;align-items:center;font-weight:900;margin-top:8px"><input type="checkbox" data-defi style="width:24px;height:24px"> Voir le défi dans l’exemple</label></div>
+<button class="reussi" type="button" aria-pressed="false" data-done>✓ On l’a réussi dans Scratch !</button>
+<div class="say coco bravo" hidden><img src="assets-guide/images/coco-saute.webp" alt="Coco" width="378" height="400" loading="lazy"><p><b class="qui">COCO</b>Bravo ! Vous venez de créer votre premier jeu. Passons à la mission 2 !</p></div>
+</div>
+</div>
+</article>
+
+<!-- ============ MISSION 2 ============ -->
+<article class="mission" id="mission-2" data-m="2">
+<div class="m-head"><span class="m-num">2</span><div><p class="m-kick">Mission 2 · 15 min</p><h2>Rafi et Coco se parlent</h2></div><span class="m-etat" hidden>✓ Réussie</span></div>
+<div class="say rafi"><img src="assets-guide/images/rafi-parle.webp" alt="Rafi" width="353" height="400" loading="lazy"><p><b class="qui">RAFI</b>Ta mission : écrire une petite histoire où je parle, puis Coco me répond. Action !</p></div>
+<p class="obj"><b>Objectifs :</b><span class="chip">mettre des actions dans l’ordre</span><span class="chip">gérer le temps</span><span class="chip">programmer 2 personnages</span></p>
+<div class="m-grid">
+<div>
+<h3><span class="ab">A</span>Regarde l’exemple</h3>
+<div class="guide" aria-live="polite" data-g>① Clique sur le drapeau vert</div>
+<div class="stage" id="s2">
+<div class="ctrl-haut"><button class="go pulse" type="button" data-go>▶ Drapeau vert</button><button class="stopb" type="button" aria-label="Arrêter (panneau rouge)" data-stop><i></i></button></div>
+<img class="m bouge" data-r src="assets-guide/images/rafi-content.webp" alt="Rafi" width="300" height="400" style="bottom:10px;left:6%">
+<img class="m bouge" data-c src="assets-guide/images/coco-content.webp" alt="Coco" width="289" height="400" style="bottom:10px;right:6%">
+<div class="bulle" style="top:84px;left:4%" data-b1 hidden>Bonjour !</div>
+<div class="bulle" style="top:84px;right:4%" data-b2 hidden>Salut ! On va où ?</div>
+</div>
+<div class="prog-ex"><p>Le programme de l’exemple</p>
+<div style="display:flex;flex-wrap:wrap;gap:16px">
+<div class="pile"><b style="color:var(--rafi);font-size:14px">RAFI</b><span class="b hat ev">quand <svg class="drapeau" width="16" height="16" viewBox="0 0 24 24" aria-label="drapeau vert" role="img"><path d="M5 21V4h12l-2.5 4L17 12H5" fill="#3DAF4A" stroke="#1F6E2A" stroke-width="1.5"/></svg> est cliqué</span><span class="b look">dire Bonjour ! pendant 2 secondes</span></div>
+<div class="pile"><b style="color:var(--coco);font-size:14px">COCO</b><span class="b hat ev">quand <svg class="drapeau" width="16" height="16" viewBox="0 0 24 24" aria-label="drapeau vert" role="img"><path d="M5 21V4h12l-2.5 4L17 12H5" fill="#3DAF4A" stroke="#1F6E2A" stroke-width="1.5"/></svg> est cliqué</span><span class="b ctl">attendre 2 secondes</span><span class="b look">dire Salut ! On va où ? pendant 2 secondes</span></div>
+</div></div>
+</div>
+<div>
+<h3><span class="ab">B</span>À toi, dans Scratch</h3>
+<ol class="steps">
+<li>En bas à droite, clique sur « Choisir un sprite » et ajoute un 2<sup>e</sup> personnage.<small>Un sprite, c’est un personnage ou un objet du projet.</small></li>
+<li>Clique sur le 1<sup>er</sup> personnage. <span class="cat c-ev">Événements</span> → <span class="b hat ev">quand <svg class="drapeau" width="16" height="16" viewBox="0 0 24 24" aria-label="drapeau vert" role="img"><path d="M5 21V4h12l-2.5 4L17 12H5" fill="#3DAF4A" stroke="#1F6E2A" stroke-width="1.5"/></svg> est cliqué</span></li>
+<li><span class="cat c-look">Apparence</span> → colle dessous <span class="b look">dire Bonjour ! pendant 2 secondes</span><small>Une bulle apparaît pendant 2 secondes.</small></li>
+<li>Clique sur le 2<sup>e</sup> personnage. Glisse le même bloc jaune, puis <span class="cat c-ctl">Contrôle</span> → <span class="b ctl">attendre 2 secondes</span><small>Il attend que le 1<sup>er</sup> ait fini de parler.</small></li>
+<li><span class="cat c-look">Apparence</span> → <span class="b look">dire … pendant 2 secondes</span> et écris : Salut ! On va où ?</li>
+<li>Clique sur le drapeau vert et regardez-les parler.</li>
+</ol>
+<details class="boite indice"><summary>💡 Besoin d’un indice ?</summary><div class="say coco"><img src="assets-guide/images/coco-parle.webp" alt="Coco" width="352" height="400" loading="lazy"><p><b class="qui">COCO</b>Chaque personnage a ses propres blocs. Clique d’abord sur le personnage, en bas à droite, avant de glisser ses blocs.</p></div></details>
+<div class="boite defi"><div class="say rafi"><img src="assets-guide/images/rafi-saute.webp" alt="Rafi" width="367" height="400" loading="lazy"><p><b class="qui">DÉFI DE RAFI</b>Ajoute une 3<sup>e</sup> réplique : c’est moi qui réponds à Coco ! Pense à bien compter les secondes d’attente.</p></div></div>
+<button class="reussi" type="button" aria-pressed="false" data-done>✓ On l’a réussi dans Scratch !</button>
+<div class="say coco bravo" hidden><img src="assets-guide/images/coco-saute.webp" alt="Coco" width="378" height="400" loading="lazy"><p><b class="qui">COCO</b>Super ! Vous êtes maintenant des scénaristes. En route pour la mission 3 !</p></div>
+</div>
+</div>
+</article>
+
+<!-- ============ MISSION 3 ============ -->
+<article class="mission" id="mission-3" data-m="3">
+<div class="m-head"><span class="m-num">3</span><div><p class="m-kick">Mission 3 · 15 min</p><h2>La carte de vœux magique</h2></div><span class="m-etat" hidden>✓ Réussie</span></div>
+<div class="say rafi"><img src="assets-guide/images/rafi-parle.webp" alt="Rafi" width="353" height="400" loading="lazy"><p><b class="qui">RAFI</b>Ta mission : créer un cadeau qui joue un son, change de couleur et souhaite de joyeuses fêtes quand on clique dessus !</p></div>
+<p class="obj"><b>Objectifs :</b><span class="chip">réagir à un clic</span><span class="chip">répéter un nombre de fois</span><span class="chip">créer un effet</span></p>
+<div class="m-grid">
+<div>
+<h3><span class="ab">A</span>Regarde l’exemple</h3>
+<div class="guide" aria-live="polite" data-g>① Clique sur le cadeau</div>
+<div class="stage" id="s3">
+<img class="m bouge" data-c src="assets-guide/images/coco-content.webp" alt="Coco" width="289" height="400" style="bottom:10px;left:12px">
+<button class="cadeau pulse" type="button" aria-label="Cliquer sur le cadeau" data-go>
+<svg width="130" height="130" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="1.5" fill="#C026D3"/><rect x="2" y="6" width="20" height="4" rx="1" fill="#A21CAF"/><rect x="10.8" y="6" width="2.4" height="15" fill="#FBBF24"/><path d="M12 6c-1.6-3.4-6-3.6-5.2-1C7.2 6.2 10 6 12 6zM12 6c1.6-3.4 6-3.6 5.2-1C16.8 6.2 14 6 12 6z" fill="#FBBF24"/></svg>
+</button>
+<div class="bulle" style="top:24px;right:12px" data-b1 hidden>Joyeuses Fêtes !</div>
+</div>
+<div class="prog-ex"><p>Le programme de l’exemple (sur le cadeau)</p>
+<div class="pile">
+<span class="b hat ev">quand ce sprite est cliqué</span>
+<span class="b snd">jouer le son … jusqu’au bout</span>
+<span class="c ctl"><span class="t">répéter 10 fois</span><span class="dedans"><span class="b look">ajouter 25 à l’effet couleur</span><span class="b ctl">attendre 0.1 secondes</span></span></span>
+<span class="b look">dire Joyeuses Fêtes !</span>
+</div></div>
+</div>
+<div>
+<h3><span class="ab">B</span>À toi, dans Scratch</h3>
+<ol class="steps">
+<li>« Choisir un sprite » → prends un cadeau, une étoile ou un sapin.</li>
+<li><span class="cat c-ev">Événements</span> → <span class="b hat ev">quand ce sprite est cliqué</span><small>Le programme démarre quand on clique sur l’objet.</small></li>
+<li><span class="cat c-snd">Son</span> → <span class="b snd">jouer le son … jusqu’au bout</span><small>Choisis un son dans l’onglet « Sons » en haut à gauche.</small></li>
+<li><span class="cat c-ctl">Contrôle</span> → <span class="b ctl">répéter 10 fois</span>, et dedans : <span class="cat c-look">Apparence</span> → <span class="b look">ajouter 25 à l’effet couleur</span> puis <span class="cat c-ctl">Contrôle</span> → <span class="b ctl">attendre 0.1 secondes</span><small>La pause permet de voir chaque couleur.</small></li>
+<li><span class="cat c-look">Apparence</span> → <span class="b look">dire Joyeuses Fêtes !</span></li>
+<li>Clique sur ton objet, dans la scène.</li>
+</ol>
+<details class="boite indice"><summary>💡 Besoin d’un indice ?</summary><div class="say coco"><img src="assets-guide/images/coco-parle.webp" alt="Coco" width="352" height="400" loading="lazy"><p><b class="qui">COCO</b>Si les couleurs changent trop vite, vérifie que le bloc « attendre 0.1 secondes » est bien <em>dans</em> la boucle « répéter ».</p></div></details>
+<div class="boite defi"><div class="say rafi"><img src="assets-guide/images/rafi-saute.webp" alt="Rafi" width="367" height="400" loading="lazy"><p><b class="qui">DÉFI DE RAFI</b>Fais changer la couleur 25 fois et ajoute ton prénom dans le message !</p></div></div>
+<button class="reussi" type="button" aria-pressed="false" data-done>✓ On l’a réussi dans Scratch !</button>
+<div class="say coco bravo" hidden><img src="assets-guide/images/coco-saute.webp" alt="Coco" width="378" height="400" loading="lazy"><p><b class="qui">COCO</b>Magnifique ! Envoyez-la à toute la famille. Mission 4, on arrive !</p></div>
+</div>
+</div>
+</article>
+
+<!-- ============ MISSION 4 ============ -->
+<article class="mission" id="mission-4" data-m="4">
+<div class="m-head"><span class="m-num">4</span><div><p class="m-kick">Mission 4 · 20 min</p><h2>Le quiz de Coco</h2></div><span class="m-etat" hidden>✓ Réussie</span></div>
+<div class="say rafi"><img src="assets-guide/images/rafi-parle.webp" alt="Rafi" width="353" height="400" loading="lazy"><p><b class="qui">RAFI</b>Ta mission : programmer Coco pour qu’il pose une question et vérifie la réponse. Toute la famille pourra jouer !</p></div>
+<p class="obj"><b>Objectifs :</b><span class="chip">poser une question</span><span class="chip">comparer une réponse</span><span class="chip">si… sinon</span></p>
+<div class="m-grid">
+<div>
+<h3><span class="ab">A</span>Regarde l’exemple</h3>
+<div class="guide" aria-live="polite" data-g>① Clique sur le drapeau vert</div>
+<div class="stage" id="s4">
+<div class="ctrl-haut"><button class="go pulse" type="button" data-go>▶ Drapeau vert</button><button class="stopb" type="button" aria-label="Arrêter (panneau rouge)" data-stop><i></i></button></div>
+<img class="m bouge" data-c src="assets-guide/images/coco-content.webp" alt="Coco" width="289" height="400" style="bottom:70px;left:12px">
+<div class="bulle" style="top:80px;left:140px" data-b1 hidden></div>
+<form class="demander" data-ask hidden><label class="sr" for="rep4" style="position:absolute;left:-999px">Ta réponse</label><input id="rep4" type="text" autocomplete="off" placeholder="Écris ta réponse"><button type="submit" aria-label="Valider la réponse">✓</button></form>
+</div>
+<div class="prog-ex"><p>Le programme de l’exemple</p>
+<div class="pile">
+<span class="b hat ev">quand <svg class="drapeau" width="16" height="16" viewBox="0 0 24 24" aria-label="drapeau vert" role="img"><path d="M5 21V4h12l-2.5 4L17 12H5" fill="#3DAF4A" stroke="#1F6E2A" stroke-width="1.5"/></svg> est cliqué</span>
+<span class="b sen">demander Quelle est la capitale du Québec ? et attendre</span>
+<span class="c ctl"><span class="t">si <span class="trou" style="background:#287A28;color:#fff">réponse = Québec</span> alors</span><span class="dedans"><span class="b look">dire Bravo !</span></span><span class="t">sinon</span><span class="dedans"><span class="b look">dire Essaie encore !</span></span></span>
+</div></div>
+</div>
+<div>
+<h3><span class="ab">B</span>À toi, dans Scratch</h3>
+<ol class="steps">
+<li><span class="cat c-ev">Événements</span> → <span class="b hat ev">quand <svg class="drapeau" width="16" height="16" viewBox="0 0 24 24" aria-label="drapeau vert" role="img"><path d="M5 21V4h12l-2.5 4L17 12H5" fill="#3DAF4A" stroke="#1F6E2A" stroke-width="1.5"/></svg> est cliqué</span></li>
+<li><span class="cat c-sen">Capteurs</span> → <span class="b sen">demander … et attendre</span> et écris ta question<small>Une case apparaît en bas de la scène pour répondre.</small></li>
+<li><span class="cat c-ctl">Contrôle</span> → <span class="b ctl">si … alors … sinon</span><small>Deux chemins : un si c’est vrai, un si c’est faux.</small></li>
+<li><span class="cat c-op">Opérateurs</span> → glisse <span class="b op">… = 50</span> dans le trou. À gauche, mets <span class="cat c-sen">Capteurs</span> → <span class="b sen">réponse</span>. À droite, écris : Québec<small>On compare ce que la personne a écrit avec la bonne réponse.</small></li>
+<li><span class="cat c-look">Apparence</span> → en haut <span class="b look">dire Bravo !</span>, en bas <span class="b look">dire Essaie encore !</span></li>
+<li>Clique sur le drapeau vert, écris ta réponse et appuie sur Entrée.</li>
+</ol>
+<details class="boite indice"><summary>💡 Besoin d’un indice ?</summary><div class="say coco"><img src="assets-guide/images/coco-parle.webp" alt="Coco" width="352" height="400" loading="lazy"><p><b class="qui">COCO</b>Les majuscules ne comptent pas, mais l’accent oui ! « quebec » sans accent donnera « Essaie encore ! ».</p></div></details>
+<div class="boite defi"><div class="say rafi"><img src="assets-guide/images/rafi-saute.webp" alt="Rafi" width="367" height="400" loading="lazy"><p><b class="qui">DÉFI DE RAFI</b>Ajoute une 2<sup>e</sup> question sous la première. Qui aura 2 sur 2 au souper ?</p></div></div>
+<button class="reussi" type="button" aria-pressed="false" data-done>✓ On l’a réussi dans Scratch !</button>
+<div class="say coco bravo" hidden><img src="assets-guide/images/coco-saute.webp" alt="Coco" width="378" height="400" loading="lazy"><p><b class="qui">COCO</b>Bravo ! Votre quiz est prêt pour le souper. Dernière mission !</p></div>
+</div>
+</div>
+</article>
+
+<!-- ============ MISSION 5 ============ -->
+<article class="mission" id="mission-5" data-m="5">
+<div class="m-head"><span class="m-num">5</span><div><p class="m-kick">Mission 5 · 10 min</p><h2>La musique de Rafi</h2></div><span class="m-etat" hidden>✓ Réussie</span></div>
+<div class="say rafi"><img src="assets-guide/images/rafi-parle.webp" alt="Rafi" width="353" height="400" loading="lazy"><p><b class="qui">RAFI</b>Ta mission finale : composer une mélodie pour que je danse. Monte le son !</p></div>
+<p class="obj"><b>Objectifs :</b><span class="chip">ajouter une extension</span><span class="chip">créer une séquence</span><span class="chip">répéter une mélodie</span></p>
+<div class="m-grid">
+<div>
+<h3><span class="ab">A</span>Regarde l’exemple</h3>
+<div class="guide" aria-live="polite" data-g>① Monte le son, puis clique sur le drapeau vert</div>
+<div class="stage" id="s5">
+<div class="ctrl-haut"><button class="go pulse" type="button" data-go>▶ Drapeau vert</button><button class="stopb" type="button" aria-label="Arrêter (panneau rouge)" data-stop><i></i></button></div>
+<img class="m bouge" data-r src="assets-guide/images/rafi-content.webp" alt="Rafi" width="300" height="400" style="bottom:10px;left:8px">
+<div class="barres" aria-hidden="true"><div class="barre"><i style="height:70px"></i>Do</div><div class="barre"><i style="height:110px"></i>Mi</div><div class="barre"><i style="height:150px"></i>Sol</div></div>
+</div>
+<div class="prog-ex"><p>Le programme de l’exemple (extension Musique)</p>
+<div class="pile">
+<span class="b hat ev">quand <svg class="drapeau" width="16" height="16" viewBox="0 0 24 24" aria-label="drapeau vert" role="img"><path d="M5 21V4h12l-2.5 4L17 12H5" fill="#3DAF4A" stroke="#1F6E2A" stroke-width="1.5"/></svg> est cliqué</span>
+<span class="c ctl"><span class="t">répéter 4 fois</span><span class="dedans">
+<span class="b mus">jouer la note 60 pendant 0.5 temps</span><span class="b mus">jouer la note 64 pendant 0.5 temps</span><span class="b mus">jouer la note 67 pendant 0.5 temps</span>
+</span></span>
+</div></div>
+</div>
+<div>
+<h3><span class="ab">B</span>À toi, dans Scratch</h3>
+<ol class="steps">
+<li>Tout en bas à gauche, clique sur le bouton bleu « Ajouter une extension », puis sur « Musique ».<small>Une nouvelle catégorie verte apparaît.</small></li>
+<li><span class="cat c-ev">Événements</span> → <span class="b hat ev">quand <svg class="drapeau" width="16" height="16" viewBox="0 0 24 24" aria-label="drapeau vert" role="img"><path d="M5 21V4h12l-2.5 4L17 12H5" fill="#3DAF4A" stroke="#1F6E2A" stroke-width="1.5"/></svg> est cliqué</span></li>
+<li><span class="cat c-ctl">Contrôle</span> → <span class="b ctl">répéter 10 fois</span> et change 10 en 4</li>
+<li><span class="cat c-mus">Musique</span> → mets 3 fois dedans <span class="b mus">jouer la note 60 pendant 0.25 temps</span><small>60 = Do, 64 = Mi, 67 = Sol. Un temps = une pulsation.</small></li>
+<li>Change les nombres : notes 60, 64, 67 et durée 0.5 pour chacune.</li>
+<li>Clique sur le drapeau vert et écoute !</li>
+</ol>
+<details class="boite indice"><summary>💡 Besoin d’un indice ?</summary><div class="say coco"><img src="assets-guide/images/coco-parle.webp" alt="Coco" width="352" height="400" loading="lazy"><p><b class="qui">COCO</b>Clique sur le nombre de la note : un petit piano s’ouvre. Tu peux choisir la note en cliquant sur une touche !</p></div></details>
+<div class="boite defi"><div class="say rafi"><img src="assets-guide/images/rafi-saute.webp" alt="Rafi" width="367" height="400" loading="lazy"><p><b class="qui">DÉFI DE RAFI</b>Compose ta propre mélodie avec 5 notes, et ajoute <span class="b mus">choisir l’instrument n° …</span> pour changer le son !</p></div></div>
+<button class="reussi" type="button" aria-pressed="false" data-done>✓ On l’a réussi dans Scratch !</button>
+<div class="say coco bravo" hidden><img src="assets-guide/images/coco-saute.webp" alt="Coco" width="378" height="400" loading="lazy"><p><b class="qui">COCO</b>Incroyable ! Les 5 missions sont terminées. Va chercher ton diplôme !</p></div>
+</div>
+</div>
+</article>
+
+</div>
+
+<section class="band" id="diplome">
+<div class="wrap">
+<h2 class="sec-titre">Ton diplôme de découverte</h2>
+<div class="diplome">
+<div>
+<p class="sec-sous">Réussis les 5 missions pour débloquer ton diplôme. Écris ton prénom, puis télécharge-le pour l’imprimer ou le montrer à ta famille.</p>
+<p class="verrou" id="verrou" aria-live="polite">Encore 5 missions à réussir.</p>
+<label for="prenom">Ton prénom<input id="prenom" type="text" maxlength="30" autocomplete="off" placeholder="Ex. : Léa"></label>
+<p style="font-size:15px;color:var(--ink-2);margin:0 0 14px">Le prénom reste sur ton appareil : il n’est envoyé nulle part.</p>
+<button class="gbtn gbtn-mag" type="button" id="dl-diplome" disabled>Télécharger mon diplôme</button>
+</div>
+<canvas id="cv-diplome" width="1600" height="1130" aria-label="Aperçu du diplôme de découverte"></canvas>
+</div>
+</div>
+</section>
+
+<section class="band" style="background:#fff">
+<div class="wrap">
+<h2 class="sec-titre">Pourquoi apprendre à programmer ?</h2>
+<p class="sec-sous">Programmer, ce n’est pas seulement pour les futurs informaticiens. C’est une façon de penser qui sert partout.</p>
+<div class="grille4">
+<div class="carte"><svg viewBox="0 0 24 24" fill="none" stroke="#6D28D9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg><b>La logique</b>Découper un problème en petites étapes.</div>
+<div class="carte"><svg viewBox="0 0 24 24" fill="none" stroke="#C026D3" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l2.4 5 5.6.8-4 3.9.9 5.6L12 15.7l-4.9 2.6.9-5.6-4-3.9 5.6-.8z"/></svg><b>La créativité</b>Inventer ses jeux, ses histoires, sa musique.</div>
+<div class="carte"><svg viewBox="0 0 24 24" fill="none" stroke="#15803D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-8 4 4 4-9 4 13"/></svg><b>La persévérance</b>Chercher, se tromper, corriger, réussir.</div>
+<div class="carte"><svg viewBox="0 0 24 24" fill="none" stroke="#C2410C" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><b>Un écran actif</b>Passer de spectateur à créateur, en famille.</div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<h2 class="sec-titre">Notre approche</h2>
+<p class="sec-sous">À l’Académie Duo Numérique, on apprend en créant, à son rythme, et souvent en duo parent-enfant.</p>
+<div class="grille3">
+<div class="carte"><b>Petits groupes</b>De 4 à 6 apprenants, regroupés par âge et par niveau. Chaque enfant est vu et entendu.</div>
+<div class="carte"><b>Accompagnement personnalisé</b>On part de ce que l’enfant aime pour l’amener plus loin, étape par étape.</div>
+<div class="carte"><b>Une formatrice d’expérience</b>Une enseignante en informatique au niveau professionnel, avec une expérience en direction pédagogique.</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="formations" style="background:#fff">
+<div class="wrap">
+<h2 class="sec-titre">Nos formations</h2>
+<p class="sec-sous">Deux offres distinctes. Aucune n’est obligatoire pour accéder à l’autre. <a href="formations/index.html">Voir toutes nos formations</a></p>
+<div class="offres">
+<div class="offre">
+<h3>MiniGénie Tech</h3>
+<div class="chips"><span class="chip">8 à 12 ans</span><span class="chip">Scratch</span><span class="chip">En ligne</span></div>
+<p style="margin:0">Une initiation à la programmation avec Scratch, en petit groupe, pour créer ses premiers jeux et animations.</p>
+<a class="gbtn gbtn-mag" href="index.html#form-preinscription">Préinscrire mon enfant</a>
+</div>
+<div class="offre">
+<h3>Coding Kids</h3>
+<div class="chips"><span class="chip">6 à 12 ans</span><span class="chip">Petits groupes</span></div>
+<p style="margin:0">Un parcours de programmation pour les enfants, accessible sans avoir suivi MiniGénie Tech.</p>
+<a class="gbtn gbtn-ligne" href="formations/coding-kids.html">Découvrir Coding Kids</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap">
+<div class="parents">
+<h2 class="sec-titre">Parents : la suite, si vous le souhaitez</h2>
+<p class="sec-sous">Le guide reste gratuit et sans inscription. Ces options sont facultatives.</p>
+<div class="choix">
+<a href="guide-gratuit-rafi-coco.pdf" download>Télécharger le guide PDF<span>À imprimer, sans laisser de courriel.</span></a>
+<a href="contact.html?interet=activites">Recevoir de nouvelles activités<span>Une nouvelle activité gratuite de temps en temps.</span></a>
+<a href="contact.html">Demander des informations<span>Une question ? On vous répond par courriel.</span></a>
+<a href="#formations">Découvrir nos formations<span>MiniGénie Tech et Coding Kids.</span></a>
+<a href="index.html#form-preinscription">Préinscrire mon enfant<span>Sans engagement : on vous recontacte.</span></a>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand"><img class="brand-badge" src="assets/logo-icon-128.png" alt="" width="38" height="38"> Académie Duo Numérique</div>
+        <p>« Apprendre autrement, en famille ou individuellement »</p>
+      </div>
+      <div class="footer-col">
+        <h4>Formations</h4>
+        <ul>
+          <li><a href="formations/coding-kids.html">Coding Kids (6 – 12 ans)</a></li>
+          <li><a href="formations/robotique.html">Robotique éducative (8 – 16 ans)</a></li>
+          <li><a href="formations/python-avance-ados.html">Tech Ados : Python &amp; projets avancés (13 – 17 ans)</a></li>
+          <li><a href="formations/duo-numerique.html">Code en Duo : Atelier parent-enfant</a></li>
+          <li><a href="formations/duo-pro-plus.html">Duo Pro+ : formation pour adultes</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Académie</h4>
+        <ul>
+          <li><a href="admissions/tarifs.html">Tarifs</a></li>
+          <li><a href="admissions/modalites-inscription.html">Modalités d'inscription</a></li>
+          <li><a href="a-propos/index.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="confidentialite.html">Confidentialité</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Coordonnées</h4>
+        <p>
+          Formations en ligne, partout dans le monde. À domicile et en ateliers collectifs selon les demandes.<br>
+          <a href="https://wa.me/14389322995" target="_blank" rel="noopener">Nous joindre sur WhatsApp</a><br>
+          contact@academieduonumerique.com
+        </p>
+        <div class="social-row social-row-footer">
+          <a class="social-btn fb" href="https://www.facebook.com/profile.php?id=61594570071461" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+          <a class="social-btn ig" href="https://www.instagram.com/academieduonumerique/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4.3"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a class="social-btn wa" href="https://wa.me/14389322995" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l4.9-1.4A10 10 0 1 0 12 2zm5.4 14.2c-.2.6-1.3 1.2-1.9 1.3-.5.1-1.1.1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.7.8 1.8.1.1.1.3 0 .5-.1.2-.2.3-.3.5-.2.2-.3.3-.5.5-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.5 1.5.3.1.5.1.7-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.7.8.2.1.4.2.4.3.1.2.1.6-.1 1.1z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      academieduonumerique.com — Formation numérique pour tous<br>Académie Duo Numérique est une activité d'Institut des métiers d'avenir.
+    </div>
+  </div>
+</footer>
+<script src="assets/main.js"></script>
+<script src="assets-guide/guide.js" defer></script>
+</body>
+</html>
