@@ -21,7 +21,7 @@ export default {
     const url = new URL(req.url);
     if (!url.pathname.startsWith('/espace-eleves')) return env.ASSETS.fetch(req);
 
-    const code = normaliser(env.CODE_ACCES);
+    const code = normaliser(env.CODE_ACCES || env.code_acces); // le nom peut être écrit en minuscules dans Cloudflare
     if (!code) return vers(url, '/espace-eleve.html?ferme=1#entrer');
     const attendu = await jeton(code);
 
