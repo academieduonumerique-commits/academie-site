@@ -1470,3 +1470,19 @@ body.fiche-v2 {
 @media (max-width: 560px) { .atelier-facts { grid-template-columns: 1fr; } }
 .pilote-action { max-width: 280px; }
 @media (max-width: 860px) { .pilote-action { max-width: none; } }
+
+/* 13 décembre 2026 : 7e lien « Espace élève » dans le menu. Entre 1101 et 1500 px, le nom passe sur deux lignes
+   et les liens se resserrent pour que tout tienne sans chevauchement. */
+@media (max-width: 1500px) and (min-width: 1101px) {
+  .brand > span { white-space: normal; max-width: 8.2em; font-size: 1.05rem; }
+  .nav-row { gap: 12px; }
+  .main-nav a.nav-link, .main-nav button.nav-link { padding: 10px 7px; font-size: .95rem; }
+}
+@media (max-width: 1700px) and (min-width: 1501px) {
+  .nav-row { gap: 14px; }
+  .main-nav a.nav-link, .main-nav button.nav-link { padding: 10px 8px; }
+}
+@media (max-width: 1280px) {
+  .main-nav { display: none; }
+  .hamburger { display: block; }
+}

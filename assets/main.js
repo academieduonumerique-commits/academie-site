@@ -369,3 +369,21 @@ function sendStudentConfirmation(formData) {
   document.addEventListener('visibilitychange', maj);
   maj();
 })();
+
+// ------------------------------------------------------------------
+// Lien « Espace élève » ajouté au menu de toutes les pages (13 décembre 2026).
+(function () {
+  var lien = '/espace-eleve.html';
+  var ici = /^\/espace-eleve/.test(location.pathname);
+  var ajouter = function (ul, classe) {
+    if (!ul || ul.querySelector('a[href="' + lien + '"]')) return;
+    var li = document.createElement('li');
+    var a = document.createElement('a');
+    a.href = lien; a.textContent = 'Espace élève';
+    if (classe) a.className = classe;
+    if (ici) a.setAttribute('aria-current', 'page');
+    li.appendChild(a); ul.appendChild(li);
+  };
+  ajouter(document.querySelector('.main-nav > ul'), 'nav-link');
+  ajouter(document.querySelector('.mobile-menu > ul'), '');
+})();
