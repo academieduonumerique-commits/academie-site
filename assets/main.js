@@ -330,7 +330,7 @@ function sendStudentConfirmation(formData) {
 
 // ------------------------------------------------------------------
 // Accueil : diaporama des photos (fondu et léger zoom, une photo toutes les 5 secondes).
-// Bouton pause ; pause au survol, au focus clavier et quand l'onglet est caché.
+// Bouton pause ; pause aussi quand l'onglet est caché.
 // Si l'ordinateur demande moins d'animations : simple fondu, sans zoom (classe diapo-doux).
 // ------------------------------------------------------------------
 (function () {
@@ -364,10 +364,8 @@ function sendStudentConfirmation(formData) {
     libelle.textContent = pauseVoulue ? 'Reprendre le diaporama' : 'Mettre le diaporama en pause';
     maj();
   });
-  bloc.addEventListener('mouseenter', function () { survol = true; maj(); });
-  bloc.addEventListener('mouseleave', function () { survol = false; maj(); });
-  bloc.addEventListener('focusin', function () { survol = true; maj(); });
-  bloc.addEventListener('focusout', function () { survol = false; maj(); });
+  // 13 décembre 2026 : plus de pause au survol ni au toucher. Sur tablette et téléphone, un simple
+  // toucher la bloquait sur une photo. Seul le bouton pause (et l'onglet caché) l'arrête.
   document.addEventListener('visibilitychange', maj);
   maj();
 })();
