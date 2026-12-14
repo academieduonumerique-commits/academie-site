@@ -7,3 +7,4 @@ node_modules/
 outils/
 portail/
 CLAUDE.md
+worker.js
