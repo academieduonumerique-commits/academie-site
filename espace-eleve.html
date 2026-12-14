@@ -91,6 +91,7 @@
   </ul>
   <ul class="mobile-menu-secondary">
     <li><a href="/admissions/comment-sinscrire.html">Comment s'inscrire</a></li>
+          <li><a href="/espace-eleve.html">Espace élève</a></li>
     <li><a href="/#questions">Questions fréquentes</a></li>
     <li><a href="/trousses.html">Nos trousses pédagogiques</a></li>
   </ul>
@@ -111,7 +112,17 @@
 
 <section class="tight">
   <div class="container">
-    <div class="status-note"><span class="status-label">En préparation</span><p>L&#39;espace élève ouvrira avec les premières sessions confirmées. Les accès personnels sont envoyés par courriel après la confirmation de l&#39;inscription : il n&#39;y a pas de compte à créer soi-même.</p></div>
+    <div class="status-note" id="entrer">
+      <form method="post" action="/espace-eleves/entrer" style="display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end">
+        <label style="flex:1;min-width:220px"><span style="display:block;font-weight:700;margin-bottom:6px">🔑 Mon code d&#39;accès</span>
+          <input name="code" required autocomplete="off" autocapitalize="characters" placeholder="Ex. : RAFI-2027" style="width:100%;font-size:1.2rem;padding:12px 14px;border:2px solid #7a2a8c;border-radius:12px;text-transform:uppercase"></label>
+        <button type="submit" class="btn btn-primary">Entrer dans mon espace</button>
+      </form>
+      <p id="msg-erreur" hidden style="margin-top:10px;color:#b00020;font-weight:700">Ce code ne fonctionne pas. Vérifiez-le ou écrivez-nous sur WhatsApp.</p>
+      <p id="msg-ferme" hidden style="margin-top:10px;font-weight:700">L&#39;espace ouvre bientôt.</p>
+      <p style="margin-top:10px">Le code est envoyé aux élèves inscrits. Aucun compte à créer.</p>
+      <script>(function(){var q=location.search;if(/erreur=1/.test(q))document.getElementById('msg-erreur').hidden=false;if(/ferme=1/.test(q))document.getElementById('msg-ferme').hidden=false;})();</script>
+    </div>
   </div>
 </section>
 
@@ -180,6 +191,7 @@
         <h4>Liens pratiques</h4>
         <ul>
           <li><a href="/admissions/comment-sinscrire.html">Comment s'inscrire</a></li>
+          <li><a href="/espace-eleve.html">Espace élève</a></li>
           <li><a href="/#questions">Questions fréquentes</a></li>
           <li><a href="/contact.html">Nous contacter</a></li>
           <li><a href="/conditions.html">Conditions d'inscription et d'annulation</a></li>

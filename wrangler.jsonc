@@ -1,13 +1,17 @@
 // Mise en ligne du site sur Cloudflare (Worker « academie-site », relié au dépôt GitHub, domaine academieduonumerique.com).
-// Site statique uniquement : pas de script, seulement des ressources servies depuis ce dossier.
+// Site statique. Un seul petit script, worker.js, garde l'Espace élèves (/espace-eleves) sous code d'accès.
 // Les fichiers exclus de la mise en ligne sont listés dans .assetsignore.
 // Publier : npx wrangler deploy   (seulement avec l'accord de la propriétaire)
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "academie-site",
+  "main": "worker.js",
   "compatibility_date": "2026-11-01",
   "assets": {
     "directory": ".",
+    "binding": "ASSETS",
+    // seules ces adresses passent par worker.js ; le reste du site est servi directement
+    "run_worker_first": ["/espace-eleves", "/espace-eleves/*"],
     // une adresse inconnue affiche /404.html avec le code 404
     "not_found_handling": "404-page"
   }
