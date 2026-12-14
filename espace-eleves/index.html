@@ -189,9 +189,11 @@
 
 <script>
 (function(){
-  // >>> Coller ici les liens Google Meet (compte Google de l'Académie)
-  var MEET_ATELIER = "";   // atelier gratuit du 19 décembre
-  var MEET_CODING  = "";   // Coding Kids, les 8 samedis
+  // Les liens Google Meet ne sont pas dans ce dépôt (il est public) : worker.js les insère à partir
+  // des secrets MEET_ATELIER et MEET_CODING enregistrés dans Cloudflare (academie-site > Settings).
+  var lien=function(v){return /^https:\/\/meet\.google\.com\//.test(v)?v:"";};
+  var MEET_ATELIER = lien("__MEET_ATELIER__");   // atelier gratuit du 19 décembre
+  var MEET_CODING  = lien("__MEET_CODING__");    // Coding Kids, les 8 samedis
   var ev=[{d:'2026-12-19',t:'Atelier gratuit',s:'Atelier',h:'10 h à 10 h 45',m:MEET_ATELIER}];
   ['2027-01-16','2027-01-23','2027-01-30','2027-02-06','2027-02-13','2027-02-20','2027-02-27','2027-03-06'].forEach(function(d,i){
     ev.push({d:d,t:'Coding Kids · séance '+(i+1),s:'Séance '+(i+1),h:'9 h 30 à 12 h 30',m:MEET_CODING});
