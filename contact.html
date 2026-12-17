@@ -21,7 +21,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/style.css?v=20261207a">
+<link rel="stylesheet" href="/assets/style.css?v=20261217a">
 <!-- seo:start -->
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://academieduonumerique.com/"},{"@type":"ListItem","position":2,"name":"Contact","item":"https://academieduonumerique.com/contact"}]}]}</script>
 <!-- seo:end -->
@@ -49,6 +49,7 @@
             </ul>
           </div>
         </li>
+        <li><a class="nav-link" href="/services.html">Services</a></li>
         <li><a class="nav-link" href="/guide-gratuit.html">Guide gratuit</a></li>
         <li><a class="nav-link" href="/notre-approche.html">Notre approche</a></li>
         <li><a class="nav-link" href="/enseigner-avec-nous.html">Enseigner avec nous</a></li>
@@ -84,6 +85,7 @@
         </ul>
       </details>
     </li>
+    <li><a href="/services.html">Services et accompagnement</a></li>
     <li><a href="/guide-gratuit.html">Guide gratuit</a></li>
     <li><a href="/notre-approche.html">Notre approche</a></li>
     <li><a href="/enseigner-avec-nous.html">Enseigner avec nous</a></li>
@@ -114,8 +116,8 @@
   <div class="container">
     <div class="grid grid-2" style="align-items:start;gap:48px;">
 
-      <div>
-        <h2 class="section-title" style="margin-bottom:20px;">Poser une question</h2>
+      <div id="formulaire">
+        <h2 class="section-title" style="margin-bottom:20px;" data-titre-contact>Poser une question</h2>
         <p class="form-hint" style="margin-bottom:16px;">Une formation vous intéresse ? Utilisez plutôt le formulaire de la page <a href="/admissions/comment-sinscrire.html?demande=interet#formulaire">Informations et inscription</a>.</p>
 
         <form class="form-grid" action="https://formspree.io/f/xdekdzrd" method="POST" data-ajax-form data-student-confirm>
@@ -138,6 +140,8 @@
             <label for="sujet">Sujet *</label>
             <select id="sujet" name="sujet" required>
               <option value="">Choisir</option>
+              <option value="Réserver une séance">Réserver une séance (services)</option>
+              <option value="Demander un devis">Demander un devis</option>
               <option>Une formation</option>
               <option>Les trousses pédagogiques</option>
               <option>L&#39;espace élève</option>
@@ -145,8 +149,27 @@
               <option>Autre question</option>
             </select>
           </div>
+          <div data-champs-service hidden>
+            <div class="field">
+              <label for="service">Service souhaité *</label>
+              <select id="service" name="service" disabled>
+                <option value="">Choisir</option>
+                <option data-id="assistance">Assistance informatique à distance — 50 $/heure</option>
+                <option data-id="chatgpt">Formation individuelle à ChatGPT — 75 $/90 minutes</option>
+                <option data-id="word-excel">Formation Word et Excel — 50 $/heure</option>
+                <option data-id="programmation">Cours particulier de programmation — 50 $/heure</option>
+                <option data-id="consultation">Consultation pédagogique — 90 $/heure</option>
+                <option data-id="entreprise">Formation en entreprise — sur devis</option>
+              </select>
+            </div>
+            <div class="field" style="margin-top:16px;">
+              <label for="disponibilites">Vos disponibilités (facultatif)</label>
+              <input type="text" id="disponibilites" name="disponibilites" placeholder="ex. mardi soir, samedi matin" disabled>
+            </div>
+            <p class="form-hint" style="margin-top:8px;"><a href="/services.html#services">Voir tous les services et tarifs</a></p>
+          </div>
           <div class="field">
-            <label for="message">Votre question *</label>
+            <label for="message" data-label-message>Votre question *</label>
             <textarea id="message" name="message" rows="6" required></textarea>
           </div>
           <label class="consent-row"><input type="checkbox" name="consent" value="oui" required> <span>J&#39;accepte d&#39;être contacté·e par l&#39;Académie Duo Numérique au sujet de cette demande. Mes renseignements ne servent qu&#39;à y répondre et ne sont pas partagés (<a href="/confidentialite.html" target="_blank" rel="noopener">confidentialité</a>). *</span></label>
@@ -210,6 +233,7 @@
           <li><a href="/formations/minigenie-tech.html">Enfants et ados : MiniGénie Tech</a></li>
           <li><a href="/formations/numerique-en-duo.html">Parent-enfant : Numérique en Duo</a></li>
           <li><a href="/formations/duo-pro-plus.html">Adultes : Duo Pro+</a></li>
+          <li><a href="/services.html">Services et accompagnement</a></li>
           <li><a href="/trousses.html">Nos trousses pédagogiques</a></li>
         </ul>
       </div>
@@ -250,6 +274,47 @@
 </footer>
 
 <script src="/assets/main.js?v=20261109a"></script>
+<script>
+// Services (17 décembre 2026) : boutons « Réserver une séance » et « Demander un devis »
+// → /contact.html?demande=reservation|devis&service=…#formulaire. Le sujet et le service sont présélectionnés,
+// l'objet du courriel reçu indique la demande. Sans JavaScript, le formulaire reste une simple question.
+(function () {
+  var form = document.querySelector('#formulaire form');
+  if (!form) return;
+  var sujet = form.querySelector('#sujet');
+  var bloc = form.querySelector('[data-champs-service]');
+  var service = form.querySelector('#service');
+  var dispo = form.querySelector('#disponibilites');
+  var objet = form.querySelector('input[name="_subject"]');
+  var labelMsg = form.querySelector('[data-label-message]');
+  var bouton = form.querySelector('button[type="submit"]');
+  var titre = document.querySelector('[data-titre-contact]');
+  var p = new URLSearchParams(location.search);
+  var voulu = { reservation: 'Réserver une séance', devis: 'Demander un devis' }[p.get('demande')];
+  var id = p.get('service');
+  var appliquer = function () {
+    var v = sujet.value;
+    var actif = v === 'Réserver une séance' || v === 'Demander un devis';
+    bloc.hidden = !actif;
+    service.disabled = dispo.disabled = !actif;
+    service.required = actif;
+    var devis = v === 'Demander un devis';
+    labelMsg.textContent = devis ? 'Votre projet (public, nombre de personnes, besoins) *' : actif ? 'Votre besoin en quelques mots *' : 'Votre question *';
+    if (!bouton.disabled) bouton.textContent = devis ? 'Envoyer ma demande de devis' : actif ? 'Envoyer ma demande de réservation' : 'Envoyer ma question';
+    if (titre) titre.textContent = devis ? 'Demander un devis' : actif ? 'Réserver une séance' : 'Poser une question';
+    objet.value = (devis ? 'Demande de devis' : actif ? 'Réservation' : 'Question') + (actif && service.value ? ' — ' + service.value : '') + ' — Contact — Académie Duo Numérique';
+  };
+  if (voulu) {
+    sujet.value = voulu;
+    if (id) Array.prototype.forEach.call(service.options, function (o) { if (o.getAttribute('data-id') === id) service.value = o.value; });
+  }
+  sujet.addEventListener('change', appliquer);
+  service.addEventListener('change', appliquer);
+  form.addEventListener('submit', appliquer, true);
+  form.addEventListener('reset', function () { setTimeout(appliquer, 0); });
+  appliquer();
+})();
+</script>
 <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 <script>
   (function () {

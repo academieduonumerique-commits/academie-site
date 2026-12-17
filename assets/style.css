@@ -1486,3 +1486,10 @@ body.fiche-v2 {
   .main-nav { display: none; }
   .hamburger { display: block; }
 }
+
+/* 17 décembre 2026 : 8e lien « Services » dans le menu. Sous 1400 px, le menu ☰ prend le relais
+   pour que le nom de l'Académie et les liens ne se chevauchent pas. */
+@media (max-width: 1400px) {
+  .main-nav { display: none; }
+  .hamburger { display: block; }
+}
